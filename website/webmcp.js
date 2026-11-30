@@ -61,6 +61,14 @@ export async function registerPageTools(
 	];
 	definitions.push(
 		{
+			name: "get_overall",
+			description:
+				"Read the overall ranking across the question types, with medals, prices, the best-value model, and each model's sanity-check outcome.",
+			keys: [],
+			readOnly: true,
+			run: () => controller.getOverall(),
+		},
+		{
 			name: "get_accuracy",
 			description:
 				"Read the selected model’s classification accuracy, per-class scores, and every incorrect prediction against the dataset labels.",
@@ -102,6 +110,7 @@ export async function registerPageTools(
 					consequentialHint: false,
 					untrustedContentHint: [
 						"get_results",
+						"get_overall",
 						"select_run",
 						"set_metric",
 						"get_accuracy",

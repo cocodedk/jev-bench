@@ -7,7 +7,9 @@
       "path": "results/published/run-decisions-score-all-20261130",
       "dataset": "decisions-score",
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
-      "source": null
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed"
     },
     {
       "id": "run-decisions-noul-all-20261130",
@@ -16,7 +18,9 @@
       "path": "results/published/run-decisions-noul-all-20261130",
       "dataset": "decisions-noul",
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
-      "source": null
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed"
     },
     {
       "id": "run-decisions-choice-all-20261130",
@@ -25,7 +29,9 @@
       "path": "results/published/run-decisions-choice-all-20261130",
       "dataset": "decisions-choice",
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
-      "source": null
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed"
     },
     {
       "id": "run-sanity-score-20261130",
@@ -34,7 +40,9 @@
       "path": "results/published/run-sanity-score-20261130",
       "dataset": "sanity-score",
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
-      "source": null
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity"
     },
     {
       "id": "run-sanity-noul-20261130",
@@ -43,7 +51,9 @@
       "path": "results/published/run-sanity-noul-20261130",
       "dataset": "sanity-noul",
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
-      "source": null
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity"
     },
     {
       "id": "run-sanity-choice-20261130",
@@ -52,7 +62,9 @@
       "path": "results/published/run-sanity-choice-20261130",
       "dataset": "sanity-choice",
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
-      "source": null
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity"
     },
     {
       "id": "run-decisions-choice-20261012",

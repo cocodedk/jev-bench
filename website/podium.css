@@ -1,0 +1,61 @@
+.winner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 6px 14px;
+	margin: 0 0 22px;
+	padding: 16px 20px;
+	background: var(--paper);
+	border: 1px solid var(--line);
+	border-left: 4px solid var(--green);
+	border-radius: 4px;
+}
+.winner[hidden],
+.overall-section[hidden] {
+	display: none;
+}
+.winner-medal {
+	font-size: 22px;
+}
+.winner strong {
+	font-size: 18px;
+	font-weight: 650;
+}
+.winner-detail {
+	font-size: 13px;
+	color: var(--muted);
+}
+.value-badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 2px 7px;
+	font-size: 10px;
+	font-weight: 600;
+	color: var(--paper);
+	background: var(--accent);
+	border-radius: 10px;
+	vertical-align: middle;
+}
+.overall-section {
+	padding: 40px 0 10px;
+}
+.sanity {
+	margin-top: 30px;
+}
+.sanity summary {
+	cursor: pointer;
+}
+.sanity-heading {
+	display: inline;
+	margin: 0;
+}
+#overall th:nth-child(2),
+#overall td:nth-child(2) {
+	text-align: left;
+}
+.outcome-pass {
+	color: var(--green);
+}
+.outcome-fail {
+	color: var(--accent);
+}

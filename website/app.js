@@ -1,9 +1,18 @@
+import {
+	badge,
+	formatPrice,
+	medal,
+	overallSnapshot,
+	renderOverall,
+	renderWinner,
+} from "./podium.js";
 import { registerPageTools } from "./webmcp.js";
 
 const METRICS = { median_ms: "Median", mean_ms: "Mean", p95_ms: "p95" };
 const byId = (id) => document.getElementById(id);
 const format = (value) => (Number.isFinite(value) ? value.toFixed(1) : "—");
 let runs = [];
+let groups = [];
 let selected = null;
 let metric = "median_ms";
 let accuracyModel = null;
@@ -27,8 +36,13 @@ function snapshot() {
 		measured_calls: selected.measured_calls,
 		dataset: selected.dataset,
 		notes: selected.notes,
-		models: selected.models.map((model) => ({
+		tie_broken_by_speed: selected.tie_broken_by_speed,
+		best_value: selected.best_value,
+		models: selected.models.map((model, index) => ({
+			rank: index + 1,
+			medal: medal(selected, index),
 			name: model.name,
+			price_per_m: model.price_per_m,
 			returned_models: [...model.returned_models],
 			median_ms: model.median_ms,
 			mean_ms: model.mean_ms,
@@ -96,8 +110,7 @@ function renderAccuracy() {
 			` · ${report.source.credit} · ${report.source.license}. ${report.source.note}`,
 		);
 	} else
-		source.textContent =
-			`Dataset: ${selected.dataset}; accuracy applies to this sample, and source details are in the downloadable run data.`;
+		source.textContent = `Dataset: ${selected.dataset}; accuracy applies to this sample, and source details are in the downloadable run data.`;
 	const classes = byId("accuracy-classes");
 	classes.replaceChildren();
 	for (const row of metrics?.classes ?? []) {
@@ -170,10 +183,17 @@ function render() {
 	const chart = byId("chart");
 	chart.replaceChildren();
 	const max = Math.max(1, ...models.map((model) => model[metric] ?? 0)) * 1.08;
-	for (const model of models) {
+	renderWinner(selected);
+	for (const [index, model] of models.entries()) {
 		const row = element("div", "bar-row");
 		const top = element("div", "bar-top");
-		top.append(element("span", "bar-label", model.label));
+		top.append(
+			element(
+				"span",
+				"bar-label",
+				`${medal(selected, index)} ${model.label}`.trim(),
+			),
+		);
 		const value = element("span", "bar-value", format(model[metric]));
 		value.append(element("small", "", " ms"));
 		top.append(value);
@@ -186,9 +206,15 @@ function render() {
 	}
 	const tbody = byId("results-body");
 	tbody.replaceChildren();
-	for (const model of models) {
+	for (const [index, model] of models.entries()) {
 		const tr = element("tr");
-		const name = element("td", "", model.label);
+		const name = element(
+			"td",
+			"",
+			`${medal(selected, index)} ${model.label}`.trim(),
+		);
+		const value = badge(selected, model);
+		if (value) name.append(value);
 		name.append(
 			element(
 				"small",
@@ -203,6 +229,7 @@ function render() {
 			element("td", "", `${model.correct_labels}/${model.valid_responses}`),
 		);
 		tr.append(element("td", "", String(model.errors)));
+		tr.append(element("td", "", formatPrice(model.price_per_m)));
 		tbody.append(tr);
 	}
 	byId("load-status").textContent =
@@ -223,7 +250,9 @@ const controller = {
 		available_accuracy_models: selected.models.map((model) => model.name),
 		available_metrics: Object.keys(METRICS),
 		available_run_ids: runs.map((run) => run.id),
+		overall_ranking: groups.length > 0,
 	}),
+	getOverall: () => overallSnapshot(groups[0]),
 	listRuns: () => runs.map((run) => ({ id: run.id, title: run.title })),
 	getResults: snapshot,
 	getAccuracy,
@@ -260,6 +289,8 @@ async function init() {
 		if (!Array.isArray(data.runs) || data.runs.length === 0)
 			throw new Error("No published runs");
 		runs = data.runs;
+		groups = data.groups ?? [];
+		renderOverall(groups[0]);
 		selected = runs[0];
 		accuracyModel = selected.models[0].name;
 		byId("accuracy-model").addEventListener("change", () =>

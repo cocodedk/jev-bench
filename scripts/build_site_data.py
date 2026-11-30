@@ -9,6 +9,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
+from site_rankings import groups, load_prices, podium, rank
+
 from jev_bench.accuracy import classification_metrics
 
 LABELS = {
@@ -25,6 +28,8 @@ def build(root: Path = ROOT) -> int:
     runs: list[dict[str, Any]] = []
     artifacts: list[tuple[Path, str]] = []
     seen = set()
+    prices = load_prices(root)
+    run_samples: dict[str, list[dict[str, Any]]] = {}
     for entry in manifest["runs"]:
         run_id = entry["id"]
         if not isinstance(run_id, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", run_id) or run_id in seen:
@@ -49,6 +54,8 @@ def build(root: Path = ROOT) -> int:
             if not sample_file.resolve().is_relative_to(source):
                 raise ValueError("External sample artifact")
             samples = [json.loads(line) for line in sample_file.read_text().splitlines() if line.strip()]
+        requested = {m["name"]: m.get("model") for m in result.get("config", {}).get("models", [])}
+        run_samples[run_id] = samples or []
         models = []
         for name, stats in source_models.items():
             accuracy = stats.get("accuracy")
@@ -59,18 +66,19 @@ def build(root: Path = ROOT) -> int:
                 "returned_models": stats["models"] if legacy else stats["returned_models"],
                 "planned": stats.get("planned", planned), "valid_responses": stats["valid_responses"],
                 "correct_labels": stats["correct_labels"], "errors": stats["errors"],
-                "skipped": stats.get("skipped", planned - stats["attempts"]), "accuracy": accuracy,
+                "skipped": stats.get("skipped", planned - stats["attempts"]), "accuracy": accuracy, "price_per_m": prices.get(requested.get(name, "")),
                 **{metric: stats[metric] for metric in ("median_ms", "mean_ms", "p95_ms")}})
+        models = rank(models)
         attempts_used = sum(bool(line.strip()) for line in (source / "attempts.jsonl").read_text().splitlines())
         runs.append({"id": run_id, **{key: entry[key] for key in ("title", "subtitle", "dataset", "notes")},
             "started_utc": result["started_utc"], "rounds": rounds, "cases": planned // rounds,
             "measured_calls": sum(stats["attempts"] for stats in source_models.values()),
             "complete": result["complete"], "attempts_used": attempts_used,
-            "models": models, "source": entry.get("source"), "json_url": f"data/{run_id}.json", "csv_url": f"data/{run_id}.csv"})
+            "models": models, "source": entry.get("source"), "group": entry.get("group"), "stage": entry.get("stage"), **podium(models), "json_url": f"data/{run_id}.json", "csv_url": f"data/{run_id}.csv"})
         artifacts.extend([(source / "results.json", f"{run_id}.json"), (source / "samples.csv", f"{run_id}.csv")])
     if not runs:
         raise ValueError("Select at least one published run")
-    serialized = json.dumps({"version": 1, "runs": runs}, indent=2, allow_nan=False) + "\n"
+    serialized = json.dumps({"version": 1, "runs": runs, "groups": groups(runs, run_samples)}, indent=2, allow_nan=False) + "\n"
     destination = root / "website" / "data"
     destination.mkdir(parents=True, exist_ok=True)
     expected = {"runs.json", *(name for _, name in artifacts)}

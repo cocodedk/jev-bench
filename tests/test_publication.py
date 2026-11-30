@@ -52,6 +52,16 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(run["models"][0]["returned_models"], ["actual-version"])
         self.assertFalse(run["complete"])
 
+    def test_price_and_group_published(self):
+        self.result["config"]["models"] = [{"name": "custom-name", "model": "vendor/model"}]
+        self.entry.update(group="g", stage="timed")
+        (self.root / "published-prices.json").write_text(json.dumps({"models": {"vendor/model": 0.04}}))
+        self.prepare()
+        BUILDER.build(self.root)
+        data = json.loads((self.root / "website/data/runs.json").read_text())
+        self.assertEqual(data["runs"][0]["models"][0]["price_per_m"], 0.04)
+        self.assertEqual((data["groups"][0]["id"], data["groups"][0]["best_value"]), ("g", "custom-name"))
+
     def test_legacy_normalization(self):
         stats = {k: v for k, v in self.stats.items() if k not in {"planned", "skipped", "returned_models"}}
         stats["models"] = ["old-version"]

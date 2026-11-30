@@ -172,7 +172,7 @@ async function browser(enabled) {
 				result.tools = await evaluate(
 					"(async () => document.modelContext?.getTools ? (await document.modelContext.getTools()).map(tool => ({name:tool.name,description:tool.description})) : [])()",
 				);
-				if (result.tools.length >= 7) break;
+				if (result.tools.length >= 8) break;
 				await delay(50);
 			}
 			assert.deepEqual(
@@ -180,6 +180,7 @@ async function browser(enabled) {
 				[
 					"describe",
 					"get_accuracy",
+					"get_overall",
 					"get_results",
 					"list_runs",
 					"select_accuracy_model",
@@ -209,6 +210,19 @@ async function browser(enabled) {
 			const published = await evaluate(
 				"fetch('data/runs.json').then(response=>response.json())",
 			);
+			const overall = await execute("get_overall", {});
+			const group = published.groups[0];
+			assert.equal(overall.group_id, group.id);
+			assert.deepEqual(
+				overall.models.map((model) => model.name),
+				group.models.map((model) => model.name),
+			);
+			const shownOverall = await evaluate(
+				"({rows:document.querySelectorAll('#overall-body tr').length,winner:document.getElementById('overall-winner').textContent,sanity:document.querySelectorAll('#sanity-body tr').length})",
+			);
+			assert.equal(shownOverall.rows, group.models.length);
+			assert.ok(shownOverall.winner.includes(group.models[0].label));
+			assert.equal(shownOverall.sanity, group.sanity.models.length);
 			let accuracyChecks = 0;
 			async function accuracyMatches(expectedRun, expectedModel) {
 				const answer = await execute("get_accuracy", {});
@@ -356,6 +370,7 @@ async function browser(enabled) {
 				"describe",
 				"list_runs",
 				"get_results",
+				"get_overall",
 				"get_accuracy",
 			]) {
 				for (const raw of [
@@ -417,7 +432,7 @@ async function browser(enabled) {
 				result.interactions.filter((item) =>
 					Object.hasOwn(item, "rejected_input"),
 				).length,
-				39 + crossRunRejections,
+				45 + crossRunRejections,
 				"All malformed native inputs were exercised",
 			);
 			const largest = published.runs

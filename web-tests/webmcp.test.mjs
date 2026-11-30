@@ -5,6 +5,7 @@ import { registerPageTools } from "../website/webmcp.js";
 const names = [
 	"describe",
 	"get_accuracy",
+	"get_overall",
 	"get_results",
 	"list_runs",
 	"select_accuracy_model",
@@ -29,6 +30,7 @@ function fixture() {
 			run_id: runId,
 			models: models[runId].map((name) => ({ name })),
 		}),
+		getOverall: () => ({ group_id: "g", models: [{ name: "model-a" }] }),
 		getAccuracy: () => ({
 			run_id: runId,
 			model_name: modelName,
@@ -75,7 +77,7 @@ function check(name, fn) {
 	test(name, fn);
 }
 check(
-	"registers exactly seven tools with closed schemas and correct read-only hints",
+	"registers exactly eight tools with closed schemas and correct read-only hints",
 	async () => {
 		const tools = await setup();
 		assert.deepEqual([...tools.keys()].toSorted(), names);
@@ -92,6 +94,7 @@ check(
 				tool.annotations.untrustedContentHint,
 				[
 					"get_results",
+					"get_overall",
 					"select_run",
 					"set_metric",
 					"get_accuracy",
@@ -122,7 +125,13 @@ check(
 );
 check("read tools return closed success envelopes", async () => {
 	const tools = await setup();
-	for (const name of ["describe", "get_results", "list_runs", "get_accuracy"])
+	for (const name of [
+		"describe",
+		"get_results",
+		"get_overall",
+		"list_runs",
+		"get_accuracy",
+	])
 		envelope(await tools.get(name).execute({}), true);
 });
 check(
@@ -268,8 +277,20 @@ check("accuracy tools declare exact required property shapes", async () => {
 		additionalProperties: false,
 	});
 });
+check("overall ranking passes through and fails closed", async () => {
+	const { controller } = fixture();
+	const tools = await setup(controller);
+	assert.deepEqual(
+		(await tools.get("get_overall").execute({})).data,
+		controller.getOverall(),
+	);
+	controller.getOverall = () => {
+		throw Error("No overall ranking published");
+	};
+	envelope(await tools.get("get_overall").execute({}), false);
+});
 assert.equal(
 	count,
-	13,
-	"The independent WebMCP suite must contain thirteen tests",
+	14,
+	"The independent WebMCP suite must contain fourteen tests",
 );

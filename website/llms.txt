@@ -7,6 +7,7 @@ Use its tools when WebMCP is available; the page also has an experiment selector
 - describe: describes the page, selected experiment, and available controls.
 - list_runs: lists the published runs available in the experiment selector.
 - get_results: reads the selected run's latency, accuracy counts, errors, and returned model names.
+- get_overall: reads the overall ranking across the question types (correct answers, then average median speed), medals, list prices, the best-value model, and each model's sanity-check result.
 - get_accuracy: reads the selected model’s accuracy percentage, macro F1, per-class scores, and each incorrect classification.
 - select_accuracy_model: chooses {"model_name":"..."} from the selected run and returns its displayed accuracy details.
 - select_run: selects a published run using {"run_id":"..."} and returns the displayed results.
