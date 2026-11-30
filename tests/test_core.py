@@ -38,6 +38,13 @@ class CoreTests(unittest.TestCase):
         self.models[:] = self.models[:1]
         self.assertEqual(self.experiment().attempt_budget, 7)
 
+    def test_model_count_limit(self):
+        self.models[:] = [{"name": f"m{i}", "adapter": "classifier.dev", "model": "jev"} for i in range(config.MAX_MODELS)]
+        self.assertEqual(len(self.experiment().config["models"]), config.MAX_MODELS)
+        self.models.append({"name": "extra", "adapter": "classifier.dev", "model": "jev"})
+        with self.assertRaises(ValueError):
+            self.experiment()
+
     def test_unknown_fields_reject_credentials(self):
         self.settings["api_key"] = "dummy-never-real"
         with self.assertRaises(ValueError):
