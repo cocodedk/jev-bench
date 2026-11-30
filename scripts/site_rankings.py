@@ -11,6 +11,7 @@ SANITY = "sanity"
 SANITY_PREFIX = "sanity-"
 PASSED = "passed"
 WRONG = "wrong answer"
+FAILED = "request failed"
 HTTP_OUTCOMES = {404: "blocked by account privacy setting", 429: "rate-limited by provider", 400: "request type not supported"}
 
 
@@ -60,7 +61,7 @@ def sanity_outcome(rows: list[dict[str, Any]]) -> str:
         if any(row.get("http_status") == status for row in rows):
             return outcome
     if any(not row.get("ok") for row in rows):
-        raise ValueError("Sanity row failed without a known HTTP status")
+        return FAILED
     return PASSED if all(row["label"] == row["expected"] for row in rows) else WRONG
 
 

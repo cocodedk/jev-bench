@@ -63,8 +63,8 @@ export function renderWinner(run) {
 
 export function renderOverall(group) {
 	const section = byId("overall");
-	section.hidden = !group;
-	if (!group) return;
+	section.hidden = !group?.models.length;
+	if (section.hidden) return;
 	winnerLine(byId("overall-winner"), group);
 	const body = byId("overall-body");
 	body.replaceChildren();
@@ -86,7 +86,7 @@ export function renderOverall(group) {
 	for (const kind of group.sanity.types) head.append(node("th", "", kind));
 	for (const th of head.children) th.scope = "col";
 	const passed = group.sanity.models.filter((model) =>
-		Object.values(model.outcomes).every((outcome) => outcome === PASSED),
+		group.sanity.types.every((kind) => model.outcomes[kind] === PASSED),
 	).length;
 	byId("sanity-count").textContent =
 		` · ${passed} of ${group.sanity.models.length} models passed`;

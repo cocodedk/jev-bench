@@ -36,6 +36,7 @@ function snapshot() {
 		measured_calls: selected.measured_calls,
 		dataset: selected.dataset,
 		notes: selected.notes,
+		stage: selected.stage ?? null,
 		tie_broken_by_speed: selected.tie_broken_by_speed,
 		best_value: selected.best_value,
 		models: selected.models.map((model, index) => ({

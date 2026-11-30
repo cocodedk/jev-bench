@@ -39,8 +39,8 @@ class RankingTests(unittest.TestCase):
         self.assertEqual(SR.sanity_outcome([row("m", False, None, status=400)]), "request type not supported")
         self.assertEqual(SR.sanity_outcome([row("m"), row("m", label="b")]), "wrong answer")
         self.assertEqual(SR.sanity_outcome([row("m")]), "passed")
-        with self.assertRaises(ValueError):
-            SR.sanity_outcome([row("m", False, None, status=500)])
+        self.assertEqual(SR.sanity_outcome([row("m", False, None, status=500)]), "request failed")
+        self.assertEqual(SR.sanity_outcome([row("m", False, None)]), "request failed")
 
     def test_groups_combine_timed_and_sanity(self):
         timed = {"id": "t", "group": "g", "stage": "timed", "dataset": "decisions-noul", "models": [model("a", 50, 100, 0.0)]}

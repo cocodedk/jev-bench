@@ -54,7 +54,7 @@ try {
 		0,
 		`Unmutated tests must pass first:\n${baseline.stdout}${baseline.stderr}`,
 	);
-	assert.match(baseline.stdout, /tests 13/);
+	assert.match(baseline.stdout, /tests 14/);
 	for (const [name, before, after] of mutations) {
 		assert.equal(
 			source.split(before).length,
@@ -77,7 +77,7 @@ try {
 		);
 		assert.match(
 			result.stdout,
-			/tests 13/,
+			/tests 14/,
 			`Mutation must run all thirteen tests: ${name}`,
 		);
 		killed.push(name);
