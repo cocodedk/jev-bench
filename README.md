@@ -61,7 +61,7 @@ A dataset contains explicit instructions, labels, and expected answers:
 }
 ```
 
-All models receive the same instructions, labels, and case text; expected answers remain local. If `warmup` is omitted, the first case is reused for warmups. Request budget: `(cases × rounds + warmups) × models`; the supplied experiments use 42 attempts each. The runner supports 1–16 models and 1–1,000 cases, validates bounds before execution, shuffles cases with a recorded seed, and rotates/reverses model order.
+All models receive the same instructions, labels, and case text; expected answers remain local. If `warmup` is omitted, the first case is reused for warmups. Request budget: `(cases × rounds + warmups) × models`; the supplied experiments use 42 attempts each. The runner supports 1–64 models and 1–1,000 cases, validates bounds before execution, shuffles cases with a recorded seed, and rotates/reverses model order.
 
 ## Jev classification accuracy
 

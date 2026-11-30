@@ -10,6 +10,7 @@ from typing import Any
 Json = dict[str, Any]
 ADAPTERS = {"openrouter-decisions", "classifier.dev"}
 QUESTION_TYPES = {"choice", "noul", "score"}
+MAX_MODELS = 64
 
 
 def finite_float(value: str) -> float:
@@ -132,8 +133,8 @@ def load_experiment(path: Path) -> Experiment:
     number(data["timeout_seconds"], "timeout_seconds", 0.1, 300)
     number(data["max_seconds"], "max_seconds", 0.1, 3600)
     models = data.get("models")
-    if not isinstance(models, list) or not 1 <= len(models) <= 16:
-        raise ValueError("Provide 1–16 named models")
+    if not isinstance(models, list) or not 1 <= len(models) <= MAX_MODELS:
+        raise ValueError(f"Provide 1–{MAX_MODELS} named models")
     names = []
     for model in models:
         model = object_value(model, "model")
