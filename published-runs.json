@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "id": "run-decisions-noul-all-20261130",
+      "title": "decisions-noul · 25 models",
+      "subtitle": "2 labels · expected answers withheld",
+      "path": "results/published/run-decisions-noul-all-20261130",
+      "dataset": "decisions-noul",
+      "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below.",
+      "source": null
+    },
+    {
       "id": "run-decisions-choice-all-20261130",
       "title": "decisions-choice · 25 models",
       "subtitle": "4 labels · expected answers withheld",
