@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "id": "run-sanity-noul-20261130",
+      "title": "sanity-noul · 40 models",
+      "subtitle": "2 labels · expected answers withheld",
+      "path": "results/published/run-sanity-noul-20261130",
+      "dataset": "sanity-noul",
+      "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below.",
+      "source": null
+    },
+    {
       "id": "run-sanity-choice-20261130",
       "title": "sanity-choice · 40 models",
       "subtitle": "4 labels · expected answers withheld",
