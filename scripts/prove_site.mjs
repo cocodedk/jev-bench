@@ -190,7 +190,7 @@ async function browser(enabled) {
 			);
 			async function execute(name, input) {
 				const value = await evaluate(
-					`(async () => { const tool = (await document.modelContext.getTools()).find(tool => tool.name === ${JSON.stringify(name)}); return document.modelContext.executeTool(tool, ${JSON.stringify(JSON.stringify(input))}); })()`,
+					`(async () => { const tool = (await document.modelContext.getTools()).find(tool => tool.name === ${JSON.stringify(name)}); return document.modelContext.executeTool(tool, ${JSON.stringify(input)}); })()`,
 				);
 				result.interactions.push({ name, input, result: value });
 				let parsed = value;
