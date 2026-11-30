@@ -2,6 +2,2853 @@
   "version": 1,
   "runs": [
     {
+      "id": "run-sanity-score-20261130",
+      "title": "sanity-score \u00b7 40 models",
+      "subtitle": "5 labels \u00b7 expected answers withheld",
+      "dataset": "sanity-score",
+      "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below.",
+      "started_utc": "2026-11-30T13:47:32.994052+00:00",
+      "rounds": 1,
+      "cases": 3,
+      "measured_calls": 120,
+      "complete": true,
+      "attempts_used": 120,
+      "models": [
+        {
+          "name": "antdigital-lingdt-decision-fast-1.0-free",
+          "label": "antdigital-lingdt-decision-fast-1.0-free",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "baseten-groundhog-1",
+          "label": "baseten-groundhog-1",
+          "returned_models": [
+            "baseten/groundhog-1-20261120"
+          ],
+          "planned": 3,
+          "valid_responses": 2,
+          "correct_labels": 2,
+          "errors": 1,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 40.0,
+            "correct": 2,
+            "valid": 2,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 310.5576325,
+          "mean_ms": 310.5576325,
+          "p95_ms": 322.34691025
+        },
+        {
+          "name": "baseten-bison-1",
+          "label": "baseten-bison-1",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "microsoft-microsoft-decision-1.1",
+          "label": "microsoft-microsoft-decision-1.1",
+          "returned_models": [
+            "microsoft/microsoft-decision-1.1-20261117"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 315.714038,
+          "mean_ms": 315.9941733333333,
+          "p95_ms": 320.7154613
+        },
+        {
+          "name": "heygen-heygen-decision-1-turbo",
+          "label": "heygen-heygen-decision-1-turbo",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "heygen-heygen-decision-1",
+          "label": "heygen-heygen-decision-1",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "perplexity-pplx-decider-flash-v1.3-free",
+          "label": "perplexity-pplx-decider-flash-v1.3-free",
+          "returned_models": [
+            "perplexity/pplx-decider-flash-v1.3-20261112"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 220.290415,
+          "mean_ms": 213.44709133333333,
+          "p95_ms": 221.6202676
+        },
+        {
+          "name": "perplexity-pplx-decider-v1.3-free",
+          "label": "perplexity-pplx-decider-v1.3-free",
+          "returned_models": [
+            "perplexity/pplx-decider-v1.3-20261112"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 287.092176,
+          "mean_ms": 284.84760266666666,
+          "p95_ms": 288.1837932
+        },
+        {
+          "name": "google-gemini-decision-1",
+          "label": "google-gemini-decision-1",
+          "returned_models": [
+            "google/gemini-decision-1-20261111"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 298.020185,
+          "mean_ms": 643.6376003333334,
+          "p95_ms": 1243.9575017
+        },
+        {
+          "name": "nace-ai-drex-max-finance",
+          "label": "nace-ai-drex-max-finance",
+          "returned_models": [
+            "nace-ai/drex-max-finance-20261110"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 1676.665472,
+          "mean_ms": 1804.112621,
+          "p95_ms": 2031.7194112999998
+        },
+        {
+          "name": "parallel-decisions-fast",
+          "label": "parallel-decisions-fast",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "morph-reflex",
+          "label": "morph-reflex",
+          "returned_models": [
+            "morph/reflex-20261103"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 330.488639,
+          "mean_ms": 417.681058,
+          "p95_ms": 622.3289812999999
+        },
+        {
+          "name": "cloudflare-clairic",
+          "label": "cloudflare-clairic",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "baseten-joey-1",
+          "label": "baseten-joey-1",
+          "returned_models": [
+            "baseten/joey-1-20261029"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 2,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 66.66666666666667,
+            "macro_f1_pct": 33.333333333333336,
+            "correct": 2,
+            "valid": 3,
+            "wrong": 1,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 2,
+                "correct": 1,
+                "precision_pct": 50.0,
+                "recall_pct": 100.0,
+                "f1_pct": 66.66666666666667
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [
+              {
+                "expected": "moderate",
+                "predicted": "low",
+                "count": 1
+              }
+            ],
+            "mistakes": [
+              {
+                "case_id": "score-01",
+                "text": "Proposed action: deploy the latest build to the staging environment, replacing the version there. Context: the previous build is kept and redeploys in minutes.",
+                "expected": "moderate",
+                "predicted": "low"
+              }
+            ]
+          },
+          "median_ms": 268.811507,
+          "mean_ms": 272.955282,
+          "p95_ms": 291.2671964
+        },
+        {
+          "name": "liquid-d1-ultra-latest",
+          "label": "liquid-d1-ultra-latest",
+          "returned_models": [
+            "liquid/d1.2-ultra-20261116"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 282.212984,
+          "mean_ms": 289.6373256666667,
+          "p95_ms": 310.6285715
+        },
+        {
+          "name": "liquid-d1-latest",
+          "label": "liquid-d1-latest",
+          "returned_models": [
+            "liquid/d1.2-20261116"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 261.95161,
+          "mean_ms": 374.71043433333335,
+          "p95_ms": 568.7811634
+        },
+        {
+          "name": "baseten-mammoth-1",
+          "label": "baseten-mammoth-1",
+          "returned_models": [
+            "baseten/mammoth-1-20261021"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 262.479046,
+          "mean_ms": 259.69738566666666,
+          "p95_ms": 264.36697059999995
+        },
+        {
+          "name": "baseten-elephant-1",
+          "label": "baseten-elephant-1",
+          "returned_models": [
+            "baseten/elephant-1-20261021"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 256.200073,
+          "mean_ms": 258.7295693333333,
+          "p95_ms": 265.2821809
+        },
+        {
+          "name": "nace-ai-drex-max",
+          "label": "nace-ai-drex-max",
+          "returned_models": [
+            "nace-ai/drex-max-20261016"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 581.453672,
+          "mean_ms": 741.6509456666666,
+          "p95_ms": 1055.8652963
+        },
+        {
+          "name": "perplexity-pplx-decider-flash-latest",
+          "label": "perplexity-pplx-decider-flash-latest",
+          "returned_models": [
+            "perplexity/pplx-decider-flash-v1.2-20261016"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 198.731136,
+          "mean_ms": 205.59488966666666,
+          "p95_ms": 217.7632218
+        },
+        {
+          "name": "respan-span-02",
+          "label": "respan-span-02",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "liquid-d1-ultra",
+          "label": "liquid-d1-ultra",
+          "returned_models": [
+            "liquid/d1-ultra-20261015"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 247.477645,
+          "mean_ms": 279.5037173333333,
+          "p95_ms": 334.310617
+        },
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "returned_models": [
+            "perplexity/pplx-decider-v1.2-20261016"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 274.143273,
+          "mean_ms": 270.85056033333336,
+          "p95_ms": 276.91743840000004
+        },
+        {
+          "name": "scaledown-classify-1",
+          "label": "scaledown-classify-1",
+          "returned_models": [
+            "scaledown/classify-1-20260928"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 365.701979,
+          "mean_ms": 500.4676053333333,
+          "p95_ms": 745.2593174
+        },
+        {
+          "name": "nace-ai-drex-v2.0",
+          "label": "nace-ai-drex-v2.0",
+          "returned_models": [
+            "nace-ai/drex-v2.0-20261009"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 540.316746,
+          "mean_ms": 485.3590106666667,
+          "p95_ms": 593.2611486
+        },
+        {
+          "name": "microsoft-microsoft-decision-1",
+          "label": "microsoft-microsoft-decision-1",
+          "returned_models": [
+            "microsoft/microsoft-decision-1-20261009"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 314.851691,
+          "mean_ms": 314.1217226666667,
+          "p95_ms": 322.4755937
+        },
+        {
+          "name": "nace-ai-drex-v1.5",
+          "label": "nace-ai-drex-v1.5",
+          "returned_models": [
+            "nace-ai/drex-v1.5-20261009"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 565.82677,
+          "mean_ms": 550.6912076666667,
+          "p95_ms": 703.2624067
+        },
+        {
+          "name": "cloudflare-clef-omni",
+          "label": "cloudflare-clef-omni",
+          "returned_models": [
+            "cloudflare/clef-omni-20261009"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 262.023737,
+          "mean_ms": 255.27404933333332,
+          "p95_ms": 266.7878177
+        },
+        {
+          "name": "upstage-solar-decide-flash",
+          "label": "upstage-solar-decide-flash",
+          "returned_models": [
+            "upstage/solar-decide-flash-20261008"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 1246.260113,
+          "mean_ms": 1253.945802,
+          "p95_ms": 1805.2459505
+        },
+        {
+          "name": "openai-gpt-6-luna-decisions",
+          "label": "openai-gpt-6-luna-decisions",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "cloudflare-clef-flash",
+          "label": "cloudflare-clef-flash",
+          "returned_models": [
+            "cloudflare/clef-flash"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 289.871916,
+          "mean_ms": 326.10867633333334,
+          "p95_ms": 422.2783374
+        },
+        {
+          "name": "cloudflare-clef",
+          "label": "cloudflare-clef",
+          "returned_models": [
+            "cloudflare/clef"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 298.062302,
+          "mean_ms": 398.57492766666667,
+          "p95_ms": 571.2898594999999
+        },
+        {
+          "name": "togethercomputer-tev1-4b-experimental",
+          "label": "togethercomputer-tev1-4b-experimental",
+          "returned_models": [
+            "togethercomputer/tev1-4b-experimental-20260923"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 259.957721,
+          "mean_ms": 338.83204466666666,
+          "p95_ms": 475.96177819999997
+        },
+        {
+          "name": "upstage-solar-decide",
+          "label": "upstage-solar-decide",
+          "returned_models": [
+            "upstage/solar-decide-20260928"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 799.96782,
+          "mean_ms": 826.245305,
+          "p95_ms": 984.0346977
+        },
+        {
+          "name": "respan-span-01",
+          "label": "respan-span-01",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "respan-span-01-lite",
+          "label": "respan-span-01-lite",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "respan-span-01-lite-free",
+          "label": "respan-span-01-lite-free",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "jaredpalmer-kev-4b",
+          "label": "jaredpalmer-kev-4b",
+          "returned_models": [],
+          "planned": 3,
+          "valid_responses": 0,
+          "correct_labels": 0,
+          "errors": 3,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": null,
+            "macro_f1_pct": null,
+            "correct": 0,
+            "valid": 0,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "moderate",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": null,
+          "mean_ms": null,
+          "p95_ms": null
+        },
+        {
+          "name": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest",
+          "returned_models": [
+            "typesafe/jev-1.14-20261014"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 200.711953,
+          "mean_ms": 206.22745899999998,
+          "p95_ms": 222.76111329999998
+        },
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "returned_models": [
+            "typesafe/jev-1.13-20260917"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "median_ms": 207.827026,
+          "mean_ms": 208.72073966666665,
+          "p95_ms": 216.6464833
+        }
+      ],
+      "source": null,
+      "json_url": "data/run-sanity-score-20261130.json",
+      "csv_url": "data/run-sanity-score-20261130.csv"
+    },
+    {
       "id": "run-sanity-noul-20261130",
       "title": "sanity-noul \u00b7 40 models",
       "subtitle": "2 labels \u00b7 expected answers withheld",
