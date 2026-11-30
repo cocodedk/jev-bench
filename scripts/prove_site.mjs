@@ -211,18 +211,24 @@ async function browser(enabled) {
 				"fetch('data/runs.json').then(response=>response.json())",
 			);
 			const overall = await execute("get_overall", {});
-			const group = published.groups[0];
-			assert.equal(overall.group_id, group.id);
 			assert.deepEqual(
-				overall.models.map((model) => model.name),
-				group.models.map((model) => model.name),
+				overall.groups.map((group) => group.group_id),
+				published.groups.map((group) => group.id),
 			);
 			const shownOverall = await evaluate(
-				"({rows:document.querySelectorAll('#overall-body tr').length,winner:document.getElementById('overall-winner').textContent,sanity:document.querySelectorAll('#sanity-body tr').length})",
+				"[...document.querySelectorAll('#overall-groups section')].map(s=>({group:s.dataset.group,rows:s.querySelectorAll('.overall-body tr').length,winner:s.querySelector('.overall-winner').textContent,sanity:s.querySelectorAll('.sanity-body tr').length}))",
 			);
-			assert.equal(shownOverall.rows, group.models.length);
-			assert.ok(shownOverall.winner.includes(group.models[0].label));
-			assert.equal(shownOverall.sanity, group.sanity.models.length);
+			assert.equal(shownOverall.length, published.groups.length);
+			for (const [index, group] of published.groups.entries()) {
+				assert.deepEqual(
+					overall.groups[index].models.map((model) => model.name),
+					group.models.map((model) => model.name),
+				);
+				assert.equal(shownOverall[index].group, group.id);
+				assert.equal(shownOverall[index].rows, group.models.length);
+				assert.ok(shownOverall[index].winner.includes(group.models[0].label));
+				assert.equal(shownOverall[index].sanity, group.sanity.models.length);
+			}
 			let accuracyChecks = 0;
 			async function accuracyMatches(expectedRun, expectedModel) {
 				const answer = await execute("get_accuracy", {});

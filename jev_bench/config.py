@@ -1,16 +1,21 @@
 """Validate experiment and dataset files before any network calls."""
 
+import base64
 import json
 import math
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
 Json = dict[str, Any]
-ADAPTERS = {"openrouter-decisions", "classifier.dev"}
+DECISIONS_ADAPTER = "openrouter-decisions"
+ADAPTERS = {DECISIONS_ADAPTER, "classifier.dev"}
 QUESTION_TYPES = {"choice", "noul", "score"}
 MAX_MODELS = 64
+IMAGE_FORMAT = "png"
+IMAGE_SUFFIX = f".{IMAGE_FORMAT}"
+PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 
 def finite_float(value: str) -> float:
@@ -92,11 +97,17 @@ def validate_dataset(data: Any) -> Json:
     if not isinstance(cases, list) or not 1 <= len(cases) <= 1000:
         raise ValueError("dataset.cases must contain 1–1000 cases")
     ids = []
-    for case in [*cases, *([data["warmup"]] if "warmup" in data else [])]:
+    for case in all_cases(data):
         case = object_value(case, "case")
-        only_keys(case, {"id", "text", "expected"}, "case")
+        only_keys(case, {"id", "text", "image", "expected"}, "case")
         ids.append(text_value(case.get("id"), "case.id"))
-        text_value(case.get("text"), "case.text")
+        if "image" not in case:
+            text_value(case.get("text"), "case.text")
+        elif "text" in case:
+            raise ValueError("A case has either text or an image")
+        elif (image := Path(text_value(case["image"], "case.image"))).suffix != IMAGE_SUFFIX \
+                or image.is_absolute() or ".." in image.parts:
+            raise ValueError("case.image must be a .png path inside the dataset folder")
         if not isinstance(case.get("expected"), str) or case["expected"] not in labels:
             raise ValueError("Every expected answer must be a dataset label")
     if len(set(ids)) != len(ids):
@@ -110,6 +121,7 @@ class Experiment:
     dataset: Json
     config_path: Path
     dataset_path: Path
+    images: dict[str, str] = field(default_factory=dict)
 
     @property
     def measured_per_model(self) -> int:
@@ -118,6 +130,27 @@ class Experiment:
     @property
     def attempt_budget(self) -> int:
         return (self.measured_per_model + self.config["warmups"]) * len(self.config["models"])
+
+
+def case_input(case: Json) -> str:
+    """The case's text, or its image path, as recorded in results."""
+    return case["text"] if "text" in case else case["image"]
+
+
+def all_cases(dataset: Json) -> list[Json]:
+    return [*dataset["cases"], *([dataset["warmup"]] if "warmup" in dataset else [])]
+
+
+def load_images(dataset: Json, folder: Path) -> dict[str, str]:
+    """Each image case's PNG as base64, keyed by case id; kept out of the dataset so results never hold it."""
+    images = {}
+    for case in all_cases(dataset):
+        if "image" in case:
+            data = (folder / case["image"]).read_bytes()
+            if not data.startswith(PNG_SIGNATURE):
+                raise ValueError("case.image must be a PNG file")
+            images[case["id"]] = base64.b64encode(data).decode()
+    return images
 
 
 def load_experiment(path: Path) -> Experiment:
@@ -159,4 +192,7 @@ def load_experiment(path: Path) -> Experiment:
     if (dataset.get("type", "choice") != "choice" or "criteria" in dataset) and any(
             m["adapter"] == "classifier.dev" for m in models):
         raise ValueError("classifier.dev answers choice datasets without criteria only")
-    return Experiment(data, dataset, path, dataset_path)
+    if any("image" in case for case in all_cases(dataset)) and any(m["adapter"] != DECISIONS_ADAPTER for m in models):
+        raise ValueError(f"Only {DECISIONS_ADAPTER} models answer image cases")
+    images = load_images(dataset, dataset_path.parent)
+    return Experiment(data, dataset, path, dataset_path, images)

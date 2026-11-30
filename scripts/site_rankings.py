@@ -74,15 +74,17 @@ def sanity(runs: list[dict[str, Any]], samples: dict[str, list[dict[str, Any]]])
             rows = [row for row in samples[run["id"]] if row["model_name"] == name and not row.get("warmup")]
             if rows:
                 outcomes[name][kind] = sanity_outcome(rows)
-    return {"types": types, "models": [{"name": n, "label": labels[n], "outcomes": o} for n, o in outcomes.items()]}
+    return {"types": types, "cases": runs[0]["cases"] if runs else 0,
+            "models": [{"name": n, "label": labels[n], "outcomes": o} for n, o in outcomes.items()]}
 
 
-def groups(runs: list[dict[str, Any]], samples: dict[str, list[dict[str, Any]]]) -> list[dict[str, Any]]:
+def groups(runs: list[dict[str, Any]], samples: dict[str, list[dict[str, Any]]],
+           titles: dict[str, str]) -> list[dict[str, Any]]:
     built = []
     for group in dict.fromkeys(run["group"] for run in runs if run.get("group")):
         members = [run for run in runs if run.get("group") == group]
         timed = [run for run in members if run.get("stage") == TIMED]
         ranked = overall(timed)
-        built.append({"id": group, "question_types": [run["dataset"] for run in timed], "models": ranked,
+        built.append({"id": group, "title": titles.get(group, group), "question_types": [run["dataset"] for run in timed], "models": ranked,
             **podium(ranked), "sanity": sanity([run for run in members if run.get("stage") == SANITY], samples)})
     return built

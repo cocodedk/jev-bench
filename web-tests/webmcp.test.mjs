@@ -30,7 +30,7 @@ function fixture() {
 			run_id: runId,
 			models: models[runId].map((name) => ({ name })),
 		}),
-		getOverall: () => ({ group_id: "g", models: [{ name: "model-a" }] }),
+		getOverall: () => ({ groups: [{ group_id: "g", models: [{ name: "model-a" }] }] }),
 		getAccuracy: () => ({
 			run_id: runId,
 			model_name: modelName,

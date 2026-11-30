@@ -32,6 +32,7 @@ def section(data: dict) -> str:
 
 def build(root: Path = ROOT) -> int:
     sets = [validate_dataset(loads(path.read_bytes())) for path in sorted(root.glob(SETS))]
+    sets = [data for data in sets if all("text" in case for case in data["cases"])]
     if not sets:
         raise ValueError(f"No datasets match {SETS}")
     payload = [{key: data[key] for key in ("name", "type", "instructions", "labels", "criteria", "cases") if key in data}

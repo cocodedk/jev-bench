@@ -12,7 +12,7 @@ def main() -> int:
     try:
         request = loads(sys.stdin.buffer.read())
         result = request_classification(request["model"], request["dataset"],
-                                        request["text"], request["timeout"])
+                                        request["text"], request["timeout"], request.get("image"))
         result["ok"] = True
     except (OSError, ValueError, TypeError, KeyError) as error:
         result = {"ok": False, "error_type": type(error).__name__,

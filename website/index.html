@@ -81,17 +81,22 @@
       <h1>Classification,<br><span>measured.</span></h1>
       <div class="hero-bottom"><p>Compare the time to an answer—and whether it’s right.<br>Repeatable cases, explicit models, every attempt recorded.</p><a class="text-link" href="https://github.com/cocodedk/jev-bench#run-an-experiment">Run an experiment <span aria-hidden="true">↗</span></a></div>
     </section>
-    <section id="overall" class="overall-section" aria-labelledby="overall-heading" hidden>
-      <div class="section-heading"><div><p class="eyebrow">ALL THREE QUESTION TYPES</p><h2 id="overall-heading">Overall winner</h2></div></div>
-      <p id="overall-winner" class="winner"></p>
-      <div class="table-wrap"><table><caption>Overall ranking across 150 answers: most correct first; equal scores go to the faster average median time</caption><thead><tr><th scope="col">Rank</th><th scope="col">Model</th><th scope="col">Correct</th><th scope="col">Average median time</th><th scope="col">Price / 1M input tokens</th></tr></thead><tbody id="overall-body"></tbody></table></div>
-      <details class="sanity">
-        <summary><h3 class="sanity-heading">Sanity check<span id="sanity-count"></span></h3></summary>
-        <p class="limits">Before the timed runs, each model answered 3 easy cases per question type. Only models that answered all 9 correctly took part in the timed runs.</p>
-        <div class="table-wrap"><table><caption>Sanity check result by model and question type</caption><thead><tr id="sanity-head"><th scope="col">Model</th></tr></thead><tbody id="sanity-body"></tbody></table></div>
-      </details>
-      <p class="limits">Prices are OpenRouter list prices on 30 Nov 2026, in US dollars per million input tokens; answers have no output charge. Every model gets the same text, but models can count tokens differently, so the cost per decision is an estimate. Check current prices on OpenRouter before you choose.</p>
-    </section>
+    <div id="overall" hidden>
+      <div id="overall-groups"></div>
+      <p class="limits">Prices are OpenRouter list prices on 30 Nov 2026, in US dollars per million input tokens; answers have no output charge. Every model gets the same input, but models can count tokens differently, especially for images, so the cost per decision is an estimate. Check current prices on OpenRouter before you choose.</p>
+    </div>
+    <template id="overall-template">
+      <section class="overall-section">
+        <div class="section-heading"><div><p class="eyebrow overall-eyebrow"></p><h2 class="overall-heading">Overall winner</h2></div></div>
+        <p class="winner overall-winner"></p>
+        <div class="table-wrap"><table><caption class="overall-caption"></caption><thead><tr><th scope="col">Rank</th><th scope="col">Model</th><th scope="col">Correct</th><th scope="col">Average median time</th><th scope="col">Price / 1M input tokens</th></tr></thead><tbody class="overall-body"></tbody></table></div>
+        <details class="sanity">
+          <summary><h3 class="sanity-heading">Sanity check<span class="sanity-count"></span></h3></summary>
+          <p class="limits sanity-note"></p>
+          <div class="table-wrap"><table><caption>Sanity check result by model and question type</caption><thead><tr class="sanity-head"></tr></thead><tbody class="sanity-body"></tbody></table></div>
+        </details>
+      </section>
+    </template>
     <section id="results" class="results-section" aria-labelledby="results-heading">
       <div class="section-heading"><div><p class="eyebrow">THE EXPERIMENTS</p><h2 id="results-heading">Results on the bench</h2></div><div class="run-control"><label for="run-picker">Experiment</label><select id="run-picker" aria-label="Select experiment"><option>Loading results…</option></select></div></div>
       <p id="load-status" role="status">Loading published experiments…</p>

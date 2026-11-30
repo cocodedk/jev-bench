@@ -1,4 +1,8 @@
 {
+  "groups": {
+    "decisions-all-20261130": "Text questions",
+    "decisions-image-20261130": "Image questions"
+  },
   "runs": [
     {
       "id": "run-decisions-score-all-20261130",
@@ -64,6 +68,28 @@
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
       "source": null,
       "group": "decisions-all-20261130",
+      "stage": "sanity"
+    },
+    {
+      "id": "run-decisions-image-20261130",
+      "title": "decisions-image · 20 models",
+      "subtitle": "4 labels · screenshots · expected answers withheld",
+      "path": "results/published/run-decisions-image-20261130",
+      "dataset": "decisions-image",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 1000 recorded attempts; inspect accuracy and individual mistakes below. Only the 20 distinct models that passed every image sanity case; ~latest aliases kept, their versioned twins left out before the run. One clef call timed out.",
+      "source": null,
+      "group": "decisions-image-20261130",
+      "stage": "timed"
+    },
+    {
+      "id": "run-sanity-image-20261130",
+      "title": "sanity-image · 30 models",
+      "subtitle": "3 labels · solid-colour images · expected answers withheld",
+      "path": "results/published/run-sanity-image-20261130",
+      "dataset": "sanity-image",
+      "notes": "3 solid-colour images; models naming every colour correctly went on to the 50-screenshot run. Only the 33 decision models that accept image input were tested. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, span-02); HTTP 400 = clairic is extraction-only; the Liquid models named the wrong colour. Versioned twins of tested ~latest aliases were removed after the run.",
+      "source": null,
+      "group": "decisions-image-20261130",
       "stage": "sanity"
     },
     {

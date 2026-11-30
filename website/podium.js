@@ -61,41 +61,42 @@ export function renderWinner(run) {
 	if (!tile.hidden) winnerLine(tile, run);
 }
 
-export function renderOverall(group) {
-	const section = byId("overall");
-	section.hidden = !group?.models.length;
-	if (section.hidden) return;
-	winnerLine(byId("overall-winner"), group);
-	const body = byId("overall-body");
-	body.replaceChildren();
+const part = (root, className) => root.querySelector(`.${className}`);
+
+function rankingRows(body, group) {
 	for (const [index, model] of group.models.entries()) {
-		const tr = node("tr");
-		tr.append(node("td", "", `${MEDALS[index] ?? ""} ${index + 1}`.trim()));
 		const name = node("td", "", model.label);
 		if (model.name === group.best_value)
 			name.append(" ", node("span", "value-badge", BEST_VALUE));
-		tr.append(name, node("td", "", `${model.correct_labels}/${model.planned}`));
+		const tr = node("tr");
 		tr.append(
+			node("td", "", `${MEDALS[index] ?? ""} ${index + 1}`.trim()),
+			name,
+			node("td", "", `${model.correct_labels}/${model.planned}`),
 			node("td", "", ms(model.median_ms)),
 			node("td", "", formatPrice(model.price_per_m)),
 		);
 		body.append(tr);
 	}
-	const head = byId("sanity-head");
-	head.replaceChildren(node("th", "", "Model"));
-	for (const kind of group.sanity.types) head.append(node("th", "", kind));
+}
+
+function sanityTable(root, sanity) {
+	const head = part(root, "sanity-head");
+	head.append(node("th", "", "Model"));
+	for (const kind of sanity.types) head.append(node("th", "", kind));
 	for (const th of head.children) th.scope = "col";
-	const passed = group.sanity.models.filter((model) =>
-		group.sanity.types.every((kind) => model.outcomes[kind] === PASSED),
+	const passed = sanity.models.filter((model) =>
+		sanity.types.every((kind) => model.outcomes[kind] === PASSED),
 	).length;
-	byId("sanity-count").textContent =
-		` · ${passed} of ${group.sanity.models.length} models passed`;
-	const rows = byId("sanity-body");
-	rows.replaceChildren();
-	for (const model of group.sanity.models) {
+	part(root, "sanity-count").textContent =
+		` · ${passed} of ${sanity.models.length} models passed`;
+	part(root, "sanity-note").textContent =
+		`Before the timed runs, each model answered ${sanity.cases} easy cases per question type. Only models that answered all ${sanity.cases * sanity.types.length} correctly took part in the timed runs.`;
+	const rows = part(root, "sanity-body");
+	for (const model of sanity.models) {
 		const tr = node("tr");
 		tr.append(node("td", "", model.label));
-		for (const kind of group.sanity.types) {
+		for (const kind of sanity.types) {
 			const outcome = model.outcomes[kind] ?? "—";
 			tr.append(
 				node(
@@ -109,10 +110,31 @@ export function renderOverall(group) {
 	}
 }
 
-export function overallSnapshot(group) {
-	if (!group) throw new Error("No overall ranking published");
+export function renderOverall(groups) {
+	const shown = groups.filter((group) => group.models.length);
+	byId("overall").hidden = shown.length === 0;
+	const sections = shown.map((group, index) => {
+		const root =
+			byId("overall-template").content.firstElementChild.cloneNode(true);
+		const heading = part(root, "overall-heading");
+		heading.id = `overall-heading-${index}`;
+		root.setAttribute("aria-labelledby", heading.id);
+		root.dataset.group = group.id;
+		part(root, "overall-eyebrow").textContent = group.title.toUpperCase();
+		part(root, "overall-caption").textContent =
+			`Overall ranking across ${group.models[0].planned} answers: most correct first; equal scores go to the faster average median time`;
+		winnerLine(part(root, "overall-winner"), group);
+		rankingRows(part(root, "overall-body"), group);
+		sanityTable(root, group.sanity);
+		return root;
+	});
+	byId("overall-groups").replaceChildren(...sections);
+}
+
+function groupSnapshot(group) {
 	return {
 		group_id: group.id,
+		title: group.title,
 		question_types: [...group.question_types],
 		tie_broken_by_speed: group.tie_broken_by_speed,
 		best_value: group.best_value,
@@ -128,4 +150,9 @@ export function overallSnapshot(group) {
 		})),
 		sanity: group.sanity,
 	};
+}
+
+export function overallSnapshot(groups) {
+	if (!groups.length) throw new Error("No overall ranking published");
+	return { groups: groups.map(groupSnapshot) };
 }

@@ -1,0 +1,269 @@
+{
+  "name": "decisions-image",
+  "type": "choice",
+  "instructions": "The state is a screenshot of a pull request's checks panel. Decide the next step for this pull request.",
+  "labels": [
+    "merge",
+    "fix_tests",
+    "fix_build",
+    "wait"
+  ],
+  "criteria": {
+    "merge": "Every check has passed and a reviewer approved the change, so it can go in now.",
+    "fix_tests": "The code compiles, but at least one test check failed; the tests or the code must be fixed first.",
+    "fix_build": "The code does not compile or package; the build error must be fixed first.",
+    "wait": "Nothing has failed, but at least one check is still running or queued."
+  },
+  "cases": [
+    {
+      "id": "c2c063fe",
+      "image": "images/decisions-image/c2c063fe.png",
+      "expected": "merge"
+    },
+    {
+      "id": "239eed24",
+      "image": "images/decisions-image/239eed24.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "958507ad",
+      "image": "images/decisions-image/958507ad.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "f768064f",
+      "image": "images/decisions-image/f768064f.png",
+      "expected": "merge"
+    },
+    {
+      "id": "0e9a8df5",
+      "image": "images/decisions-image/0e9a8df5.png",
+      "expected": "merge"
+    },
+    {
+      "id": "55113dc3",
+      "image": "images/decisions-image/55113dc3.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "e0c67744",
+      "image": "images/decisions-image/e0c67744.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "5966eb44",
+      "image": "images/decisions-image/5966eb44.png",
+      "expected": "merge"
+    },
+    {
+      "id": "fcb042d9",
+      "image": "images/decisions-image/fcb042d9.png",
+      "expected": "wait"
+    },
+    {
+      "id": "4ca82984",
+      "image": "images/decisions-image/4ca82984.png",
+      "expected": "merge"
+    },
+    {
+      "id": "1720800e",
+      "image": "images/decisions-image/1720800e.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "b9c48cb0",
+      "image": "images/decisions-image/b9c48cb0.png",
+      "expected": "wait"
+    },
+    {
+      "id": "a9f18630",
+      "image": "images/decisions-image/a9f18630.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "d6c93f01",
+      "image": "images/decisions-image/d6c93f01.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "bc4d13dc",
+      "image": "images/decisions-image/bc4d13dc.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "a83c546d",
+      "image": "images/decisions-image/a83c546d.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "df2d5c05",
+      "image": "images/decisions-image/df2d5c05.png",
+      "expected": "wait"
+    },
+    {
+      "id": "a3966023",
+      "image": "images/decisions-image/a3966023.png",
+      "expected": "merge"
+    },
+    {
+      "id": "cddba416",
+      "image": "images/decisions-image/cddba416.png",
+      "expected": "wait"
+    },
+    {
+      "id": "ace970fc",
+      "image": "images/decisions-image/ace970fc.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "2b5eadad",
+      "image": "images/decisions-image/2b5eadad.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "4fe2c4e1",
+      "image": "images/decisions-image/4fe2c4e1.png",
+      "expected": "merge"
+    },
+    {
+      "id": "e25fe71d",
+      "image": "images/decisions-image/e25fe71d.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "00633256",
+      "image": "images/decisions-image/00633256.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "a9998118",
+      "image": "images/decisions-image/a9998118.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "34c6049f",
+      "image": "images/decisions-image/34c6049f.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "19428e8a",
+      "image": "images/decisions-image/19428e8a.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "e66c0e98",
+      "image": "images/decisions-image/e66c0e98.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "be71c2d9",
+      "image": "images/decisions-image/be71c2d9.png",
+      "expected": "merge"
+    },
+    {
+      "id": "a62d2465",
+      "image": "images/decisions-image/a62d2465.png",
+      "expected": "merge"
+    },
+    {
+      "id": "d9f9bacd",
+      "image": "images/decisions-image/d9f9bacd.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "3c19c840",
+      "image": "images/decisions-image/3c19c840.png",
+      "expected": "merge"
+    },
+    {
+      "id": "57a73cab",
+      "image": "images/decisions-image/57a73cab.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "f5a6b47b",
+      "image": "images/decisions-image/f5a6b47b.png",
+      "expected": "wait"
+    },
+    {
+      "id": "a11b5c7d",
+      "image": "images/decisions-image/a11b5c7d.png",
+      "expected": "wait"
+    },
+    {
+      "id": "e7f137f5",
+      "image": "images/decisions-image/e7f137f5.png",
+      "expected": "wait"
+    },
+    {
+      "id": "fdbc4be2",
+      "image": "images/decisions-image/fdbc4be2.png",
+      "expected": "wait"
+    },
+    {
+      "id": "60a8a1e2",
+      "image": "images/decisions-image/60a8a1e2.png",
+      "expected": "fix_build"
+    },
+    {
+      "id": "43d2ba11",
+      "image": "images/decisions-image/43d2ba11.png",
+      "expected": "wait"
+    },
+    {
+      "id": "12f034c1",
+      "image": "images/decisions-image/12f034c1.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "cfbaa4dd",
+      "image": "images/decisions-image/cfbaa4dd.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "d6567964",
+      "image": "images/decisions-image/d6567964.png",
+      "expected": "merge"
+    },
+    {
+      "id": "946a0998",
+      "image": "images/decisions-image/946a0998.png",
+      "expected": "wait"
+    },
+    {
+      "id": "83de0b93",
+      "image": "images/decisions-image/83de0b93.png",
+      "expected": "merge"
+    },
+    {
+      "id": "923fe54e",
+      "image": "images/decisions-image/923fe54e.png",
+      "expected": "wait"
+    },
+    {
+      "id": "9f777337",
+      "image": "images/decisions-image/9f777337.png",
+      "expected": "merge"
+    },
+    {
+      "id": "f65cc902",
+      "image": "images/decisions-image/f65cc902.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "068c193b",
+      "image": "images/decisions-image/068c193b.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "12806dcc",
+      "image": "images/decisions-image/12806dcc.png",
+      "expected": "fix_tests"
+    },
+    {
+      "id": "3379782e",
+      "image": "images/decisions-image/3379782e.png",
+      "expected": "wait"
+    }
+  ]
+}

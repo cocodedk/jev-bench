@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import __version__
-from .config import Experiment, Json, loads
+from .config import Experiment, Json, case_input, loads
 from .reporting import markdown_report, summarize
 
 
@@ -87,7 +87,7 @@ def run_experiment(experiment: Experiment, output: Path,
                 model, case = entry["model"], entry["case"]
                 row = {"pair": entry["pair"], "warmup": entry["warmup"], "model_name": model["name"],
                        "adapter": model["adapter"], "requested_model": model["model"],
-                       "case_id": case["id"], "text": case["text"], "expected": case["expected"]}
+                       "case_id": case["id"], "text": case_input(case), "expected": case["expected"]}
                 attempts.write(json.dumps(row) + "\n")
                 attempts.flush()
                 os.fsync(attempts.fileno())
@@ -97,7 +97,8 @@ def run_experiment(experiment: Experiment, output: Path,
                     stop_reason = "deadline"
                 else:
                     request = {"model": model, "dataset": {k: experiment.dataset[k]
-                               for k in ("type", "labels", "criteria", "instructions") if k in experiment.dataset}, "text": case["text"], "timeout": timeout}
+                               for k in ("type", "labels", "criteria", "instructions") if k in experiment.dataset},
+                               "text": case.get("text"), "image": experiment.images.get(case["id"]), "timeout": timeout}
                     try:
                         row.update(execute(request, timeout))
                     except KeyboardInterrupt:

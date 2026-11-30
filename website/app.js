@@ -253,7 +253,7 @@ const controller = {
 		available_run_ids: runs.map((run) => run.id),
 		overall_ranking: groups.length > 0,
 	}),
-	getOverall: () => overallSnapshot(groups[0]),
+	getOverall: () => overallSnapshot(groups),
 	listRuns: () => runs.map((run) => ({ id: run.id, title: run.title })),
 	getResults: snapshot,
 	getAccuracy,
@@ -291,7 +291,7 @@ async function init() {
 			throw new Error("No published runs");
 		runs = data.runs;
 		groups = data.groups ?? [];
-		renderOverall(groups[0]);
+		renderOverall(groups);
 		selected = runs[0];
 		accuracyModel = selected.models[0].name;
 		byId("accuracy-model").addEventListener("change", () =>

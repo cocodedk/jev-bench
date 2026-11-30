@@ -6,7 +6,7 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .config import load_experiment
+from .config import DECISIONS_ADAPTER, load_experiment
 from .runner import run_experiment
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,7 +25,7 @@ def main() -> int:
                 "measured_per_model": experiment.measured_per_model,
                 "attempt_budget": experiment.attempt_budget}, indent=2))
             return 0
-        needs_key = any(m["adapter"] == "openrouter-decisions" for m in experiment.config["models"])
+        needs_key = any(m["adapter"] == DECISIONS_ADAPTER for m in experiment.config["models"])
         if needs_key and not os.environ.get("OPENROUTER_API_KEY", "").strip():
             parser.error("Export OPENROUTER_API_KEY before running an OpenRouter experiment")
         output = args.output or ROOT / "results" / ("run-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))

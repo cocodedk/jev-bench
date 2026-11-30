@@ -1,0 +1,5521 @@
+{
+  "schema_version": 1,
+  "benchmark_version": "0.1.0",
+  "started_utc": "2026-11-30T15:12:45.133280+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "config": {
+    "rounds": 1,
+    "warmups": 0,
+    "seed": 42,
+    "timeout_seconds": 30,
+    "max_seconds": 3600,
+    "dataset": "../datasets/sanity-image.json",
+    "models": [
+      {
+        "name": "baseten-groundhog-1",
+        "adapter": "openrouter-decisions",
+        "model": "baseten/groundhog-1"
+      },
+      {
+        "name": "baseten-bison-1",
+        "adapter": "openrouter-decisions",
+        "model": "baseten/bison-1"
+      },
+      {
+        "name": "microsoft-microsoft-decision-1.1",
+        "adapter": "openrouter-decisions",
+        "model": "microsoft/microsoft-decision-1.1"
+      },
+      {
+        "name": "liquid-d1.2-ultra",
+        "adapter": "openrouter-decisions",
+        "model": "liquid/d1.2-ultra"
+      },
+      {
+        "name": "liquid-d1.2",
+        "adapter": "openrouter-decisions",
+        "model": "liquid/d1.2"
+      },
+      {
+        "name": "heygen-heygen-decision-1-turbo",
+        "adapter": "openrouter-decisions",
+        "model": "heygen/heygen-decision-1-turbo"
+      },
+      {
+        "name": "heygen-heygen-decision-1",
+        "adapter": "openrouter-decisions",
+        "model": "heygen/heygen-decision-1"
+      },
+      {
+        "name": "perplexity-pplx-decider-flash-v1.3-free",
+        "adapter": "openrouter-decisions",
+        "model": "perplexity/pplx-decider-flash-v1.3:free"
+      },
+      {
+        "name": "perplexity-pplx-decider-v1.3-free",
+        "adapter": "openrouter-decisions",
+        "model": "perplexity/pplx-decider-v1.3:free"
+      },
+      {
+        "name": "google-gemini-decision-1",
+        "adapter": "openrouter-decisions",
+        "model": "google/gemini-decision-1"
+      },
+      {
+        "name": "nace-ai-drex-max-finance",
+        "adapter": "openrouter-decisions",
+        "model": "nace-ai/drex-max-finance"
+      },
+      {
+        "name": "morph-reflex",
+        "adapter": "openrouter-decisions",
+        "model": "morph/reflex"
+      },
+      {
+        "name": "cloudflare-clairic",
+        "adapter": "openrouter-decisions",
+        "model": "cloudflare/clairic"
+      },
+      {
+        "name": "baseten-joey-1",
+        "adapter": "openrouter-decisions",
+        "model": "baseten/joey-1"
+      },
+      {
+        "name": "liquid-d1-ultra-latest",
+        "adapter": "openrouter-decisions",
+        "model": "~liquid/d1-ultra-latest"
+      },
+      {
+        "name": "liquid-d1-latest",
+        "adapter": "openrouter-decisions",
+        "model": "~liquid/d1-latest"
+      },
+      {
+        "name": "baseten-mammoth-1",
+        "adapter": "openrouter-decisions",
+        "model": "baseten/mammoth-1"
+      },
+      {
+        "name": "baseten-elephant-1",
+        "adapter": "openrouter-decisions",
+        "model": "baseten/elephant-1"
+      },
+      {
+        "name": "nace-ai-drex-max",
+        "adapter": "openrouter-decisions",
+        "model": "nace-ai/drex-max"
+      },
+      {
+        "name": "perplexity-pplx-decider-flash-latest",
+        "adapter": "openrouter-decisions",
+        "model": "~perplexity/pplx-decider-flash-latest"
+      },
+      {
+        "name": "respan-span-02",
+        "adapter": "openrouter-decisions",
+        "model": "respan/span-02"
+      },
+      {
+        "name": "liquid-d1-ultra",
+        "adapter": "openrouter-decisions",
+        "model": "liquid/d1-ultra"
+      },
+      {
+        "name": "perplexity-pplx-decider-latest",
+        "adapter": "openrouter-decisions",
+        "model": "~perplexity/pplx-decider-latest"
+      },
+      {
+        "name": "scaledown-classify-1",
+        "adapter": "openrouter-decisions",
+        "model": "scaledown/classify-1"
+      },
+      {
+        "name": "cloudflare-clef-omni",
+        "adapter": "openrouter-decisions",
+        "model": "cloudflare/clef-omni"
+      },
+      {
+        "name": "openai-gpt-6-luna-decisions",
+        "adapter": "openrouter-decisions",
+        "model": "openai/gpt-6-luna-decisions"
+      },
+      {
+        "name": "cloudflare-clef-flash",
+        "adapter": "openrouter-decisions",
+        "model": "cloudflare/clef-flash"
+      },
+      {
+        "name": "cloudflare-clef",
+        "adapter": "openrouter-decisions",
+        "model": "cloudflare/clef"
+      },
+      {
+        "name": "typesafe-jev-latest",
+        "adapter": "openrouter-decisions",
+        "model": "~typesafe/jev-latest"
+      },
+      {
+        "name": "typesafe-jev-1.13",
+        "adapter": "openrouter-decisions",
+        "model": "typesafe/jev-1.13"
+      }
+    ]
+  },
+  "dataset": {
+    "name": "sanity-image",
+    "type": "choice",
+    "instructions": "The state is an image. Name the colour that fills it.",
+    "labels": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "criteria": {
+      "red": "The image is filled with red.",
+      "green": "The image is filled with green.",
+      "blue": "The image is filled with blue."
+    },
+    "cases": [
+      {
+        "id": "c2c063fe",
+        "image": "images/sanity-image/c2c063fe.png",
+        "expected": "red"
+      },
+      {
+        "id": "239eed24",
+        "image": "images/sanity-image/239eed24.png",
+        "expected": "green"
+      },
+      {
+        "id": "958507ad",
+        "image": "images/sanity-image/958507ad.png",
+        "expected": "blue"
+      }
+    ]
+  },
+  "experiment_sha256": "5af65f1495c509a07f284b1c79d043e311dd9ba2b9065d62a363045866cd00dc",
+  "dataset_sha256": "b96c4cafee537edbd9ec78cfddef4fdb8be09ed80529f06ef3b0781e1463e846",
+  "source_sha256": {
+    "__init__.py": "835988cd49be2e643d7c158af03c6bd516bcf9aba64bed5e2e7be23e97a6b6f0",
+    "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "accuracy.py": "ebced76490a627081067c7e89dc0a95b218e0b214ed20aaec90ed8b0ae2241f5",
+    "cli.py": "75e482135e519acb7cee030156abdf824eef25e5969853200b34a8cb0e009226",
+    "config.py": "c9886b335994f5ae90b5c19ef5020eedc2d336d493b23b9645d16d027fe0412f",
+    "providers.py": "f6ecd73a633ce37fa822a4462f10ca3e4bd171c3f917bb4da3246be2eef61f18",
+    "reporting.py": "68dba9518cfbb2af2f589f3d2aae1f9c38fce5cdf7a3ffd377fe4ac45f21d966",
+    "runner.py": "24d8b9e311281d1e0188678c2911842f207512f3f5a374d581e3882ad1b38481",
+    "worker.py": "339ca57e1030e1875d9e3119596cd8afb891cef9abe79523c976f434ffefc889"
+  },
+  "attempt_budget": 90,
+  "planned_measured_per_model": 3,
+  "attempts_used": 90,
+  "complete": true,
+  "stop_reason": null,
+  "all_valid": false,
+  "summary": {
+    "models": {
+      "baseten-groundhog-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "baseten/groundhog-1-20261120"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 347.591999,
+        "median_ms": 337.377267,
+        "p95_ms": 365.2343802,
+        "min_ms": 337.069115,
+        "max_ms": 368.329615,
+        "mean_wall_ms": 510.02458466666667
+      },
+      "baseten-bison-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "baseten/bison-1-20261120"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 781.370114,
+        "median_ms": 373.151325,
+        "p95_ms": 1494.2219573999998,
+        "min_ms": 352.173656,
+        "max_ms": 1618.785361,
+        "mean_wall_ms": 933.668647
+      },
+      "microsoft-microsoft-decision-1.1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "microsoft/microsoft-decision-1.1-20261117"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 590.6048153333334,
+        "median_ms": 490.532125,
+        "p95_ms": 839.9860366,
+        "min_ms": 402.468072,
+        "max_ms": 878.814249,
+        "mean_wall_ms": 744.0960483333333
+      },
+      "liquid-d1.2-ultra": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 1,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 33.333333333333336,
+          "macro_f1_pct": 16.666666666666668,
+          "correct": 1,
+          "valid": 3,
+          "wrong": 2,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 3,
+              "correct": 1,
+              "precision_pct": 33.333333333333336,
+              "recall_pct": 100.0,
+              "f1_pct": 50.0
+            }
+          ],
+          "confusions": [
+            {
+              "expected": "green",
+              "predicted": "blue",
+              "count": 1
+            },
+            {
+              "expected": "red",
+              "predicted": "blue",
+              "count": 1
+            }
+          ],
+          "mistakes": [
+            {
+              "case_id": "239eed24",
+              "text": "images/sanity-image/239eed24.png",
+              "expected": "green",
+              "predicted": "blue"
+            },
+            {
+              "case_id": "c2c063fe",
+              "text": "images/sanity-image/c2c063fe.png",
+              "expected": "red",
+              "predicted": "blue"
+            }
+          ]
+        },
+        "returned_models": [
+          "liquid/d1.2-ultra-20261116"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 518.627292,
+        "median_ms": 543.6756,
+        "p95_ms": 675.0568314,
+        "min_ms": 322.55153,
+        "max_ms": 689.654746,
+        "mean_wall_ms": 666.8019653333333
+      },
+      "liquid-d1.2": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 1,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 33.333333333333336,
+          "macro_f1_pct": 16.666666666666668,
+          "correct": 1,
+          "valid": 3,
+          "wrong": 2,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 3,
+              "correct": 1,
+              "precision_pct": 33.333333333333336,
+              "recall_pct": 100.0,
+              "f1_pct": 50.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [
+            {
+              "expected": "blue",
+              "predicted": "red",
+              "count": 1
+            },
+            {
+              "expected": "green",
+              "predicted": "red",
+              "count": 1
+            }
+          ],
+          "mistakes": [
+            {
+              "case_id": "239eed24",
+              "text": "images/sanity-image/239eed24.png",
+              "expected": "green",
+              "predicted": "red"
+            },
+            {
+              "case_id": "958507ad",
+              "text": "images/sanity-image/958507ad.png",
+              "expected": "blue",
+              "predicted": "red"
+            }
+          ]
+        },
+        "returned_models": [
+          "liquid/d1.2-20261116"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 393.546857,
+        "median_ms": 360.188003,
+        "p95_ms": 476.2193654,
+        "min_ms": 331.340829,
+        "max_ms": 489.111739,
+        "mean_wall_ms": 548.5320736666666
+      },
+      "heygen-heygen-decision-1-turbo": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 0,
+        "errors": 3,
+        "correct_labels": 0,
+        "accuracy_denominator": 0,
+        "accuracy": {
+          "accuracy_pct": null,
+          "macro_f1_pct": null,
+          "correct": 0,
+          "valid": 0,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [],
+        "missing_model_metadata": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "mean_wall_ms": null
+      },
+      "heygen-heygen-decision-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 0,
+        "errors": 3,
+        "correct_labels": 0,
+        "accuracy_denominator": 0,
+        "accuracy": {
+          "accuracy_pct": null,
+          "macro_f1_pct": null,
+          "correct": 0,
+          "valid": 0,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [],
+        "missing_model_metadata": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "mean_wall_ms": null
+      },
+      "perplexity-pplx-decider-flash-v1.3-free": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "perplexity/pplx-decider-flash-v1.3-20261112"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 276.15283966666664,
+        "median_ms": 255.54789,
+        "p95_ms": 318.5592948,
+        "min_ms": 247.350067,
+        "max_ms": 325.560562,
+        "mean_wall_ms": 429.33438366666667
+      },
+      "perplexity-pplx-decider-v1.3-free": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "perplexity/pplx-decider-v1.3-20261112"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 340.3629276666667,
+        "median_ms": 339.065266,
+        "p95_ms": 348.70508320000005,
+        "min_ms": 332.247343,
+        "max_ms": 349.776174,
+        "mean_wall_ms": 486.4610313333333
+      },
+      "google-gemini-decision-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "google/gemini-decision-1-20261111"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 1803.7310923333334,
+        "median_ms": 1956.017543,
+        "p95_ms": 2762.7075185,
+        "min_ms": 602.835996,
+        "max_ms": 2852.339738,
+        "mean_wall_ms": 1961.7049526666665
+      },
+      "nace-ai-drex-max-finance": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "nace-ai/drex-max-finance-20261110"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 684.7715083333334,
+        "median_ms": 703.253975,
+        "p95_ms": 704.05187,
+        "min_ms": 646.920025,
+        "max_ms": 704.140525,
+        "mean_wall_ms": 834.4857036666667
+      },
+      "morph-reflex": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "morph/reflex-20261103"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 554.6138906666666,
+        "median_ms": 607.781846,
+        "p95_ms": 667.2426122,
+        "min_ms": 382.210462,
+        "max_ms": 673.849364,
+        "mean_wall_ms": 704.7673696666667
+      },
+      "cloudflare-clairic": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 0,
+        "errors": 3,
+        "correct_labels": 0,
+        "accuracy_denominator": 0,
+        "accuracy": {
+          "accuracy_pct": null,
+          "macro_f1_pct": null,
+          "correct": 0,
+          "valid": 0,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [],
+        "missing_model_metadata": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "mean_wall_ms": null
+      },
+      "baseten-joey-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "baseten/joey-1-20261029"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 341.8418853333333,
+        "median_ms": 300.745551,
+        "p95_ms": 420.69768059999996,
+        "min_ms": 290.75441,
+        "max_ms": 434.025695,
+        "mean_wall_ms": 502.641994
+      },
+      "liquid-d1-ultra-latest": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 1,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 33.333333333333336,
+          "macro_f1_pct": 16.666666666666668,
+          "correct": 1,
+          "valid": 3,
+          "wrong": 2,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 3,
+              "correct": 1,
+              "precision_pct": 33.333333333333336,
+              "recall_pct": 100.0,
+              "f1_pct": 50.0
+            }
+          ],
+          "confusions": [
+            {
+              "expected": "green",
+              "predicted": "blue",
+              "count": 1
+            },
+            {
+              "expected": "red",
+              "predicted": "blue",
+              "count": 1
+            }
+          ],
+          "mistakes": [
+            {
+              "case_id": "239eed24",
+              "text": "images/sanity-image/239eed24.png",
+              "expected": "green",
+              "predicted": "blue"
+            },
+            {
+              "case_id": "c2c063fe",
+              "text": "images/sanity-image/c2c063fe.png",
+              "expected": "red",
+              "predicted": "blue"
+            }
+          ]
+        },
+        "returned_models": [
+          "liquid/d1.2-ultra-20261116"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 2522.5964243333333,
+        "median_ms": 3341.790635,
+        "p95_ms": 3708.2922746,
+        "min_ms": 476.983959,
+        "max_ms": 3749.014679,
+        "mean_wall_ms": 2665.171317
+      },
+      "liquid-d1-latest": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 1,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 33.333333333333336,
+          "macro_f1_pct": 16.666666666666668,
+          "correct": 1,
+          "valid": 3,
+          "wrong": 2,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 3,
+              "correct": 1,
+              "precision_pct": 33.333333333333336,
+              "recall_pct": 100.0,
+              "f1_pct": 50.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [
+            {
+              "expected": "blue",
+              "predicted": "red",
+              "count": 1
+            },
+            {
+              "expected": "green",
+              "predicted": "red",
+              "count": 1
+            }
+          ],
+          "mistakes": [
+            {
+              "case_id": "239eed24",
+              "text": "images/sanity-image/239eed24.png",
+              "expected": "green",
+              "predicted": "red"
+            },
+            {
+              "case_id": "958507ad",
+              "text": "images/sanity-image/958507ad.png",
+              "expected": "blue",
+              "predicted": "red"
+            }
+          ]
+        },
+        "returned_models": [
+          "liquid/d1.2-20261116"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 379.2206913333334,
+        "median_ms": 303.496509,
+        "p95_ms": 517.1113596,
+        "min_ms": 293.319222,
+        "max_ms": 540.846343,
+        "mean_wall_ms": 531.0302213333333
+      },
+      "baseten-mammoth-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "baseten/mammoth-1-20261021"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 348.3650156666667,
+        "median_ms": 355.567695,
+        "p95_ms": 359.12139,
+        "min_ms": 330.011107,
+        "max_ms": 359.516245,
+        "mean_wall_ms": 506.0083343333333
+      },
+      "baseten-elephant-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "baseten/elephant-1-20261021"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 299.892,
+        "median_ms": 297.616735,
+        "p95_ms": 308.0699641,
+        "min_ms": 292.827831,
+        "max_ms": 309.231434,
+        "mean_wall_ms": 459.59149933333333
+      },
+      "nace-ai-drex-max": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "nace-ai/drex-max-20261016"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 607.2584603333333,
+        "median_ms": 598.981811,
+        "p95_ms": 625.5921911,
+        "min_ms": 594.24467,
+        "max_ms": 628.5489,
+        "mean_wall_ms": 763.0472776666667
+      },
+      "perplexity-pplx-decider-flash-latest": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "perplexity/pplx-decider-flash-v1.2-20261016"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 291.14284399999997,
+        "median_ms": 299.37092,
+        "p95_ms": 340.13514019999997,
+        "min_ms": 229.393114,
+        "max_ms": 344.664498,
+        "mean_wall_ms": 444.93642
+      },
+      "respan-span-02": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 0,
+        "errors": 3,
+        "correct_labels": 0,
+        "accuracy_denominator": 0,
+        "accuracy": {
+          "accuracy_pct": null,
+          "macro_f1_pct": null,
+          "correct": 0,
+          "valid": 0,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [],
+        "missing_model_metadata": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "mean_wall_ms": null
+      },
+      "liquid-d1-ultra": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 2,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 66.66666666666667,
+          "macro_f1_pct": 55.555555555555564,
+          "correct": 2,
+          "valid": 3,
+          "wrong": 1,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 2,
+              "correct": 1,
+              "precision_pct": 50.0,
+              "recall_pct": 100.0,
+              "f1_pct": 66.66666666666667
+            }
+          ],
+          "confusions": [
+            {
+              "expected": "red",
+              "predicted": "blue",
+              "count": 1
+            }
+          ],
+          "mistakes": [
+            {
+              "case_id": "c2c063fe",
+              "text": "images/sanity-image/c2c063fe.png",
+              "expected": "red",
+              "predicted": "blue"
+            }
+          ]
+        },
+        "returned_models": [
+          "liquid/d1-ultra-20261015"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 388.83154333333334,
+        "median_ms": 390.627416,
+        "p95_ms": 402.8853512,
+        "min_ms": 371.61987,
+        "max_ms": 404.247344,
+        "mean_wall_ms": 548.139139
+      },
+      "perplexity-pplx-decider-latest": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "perplexity/pplx-decider-v1.2-20261016"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 455.4502,
+        "median_ms": 342.02557,
+        "p95_ms": 652.8958417,
+        "min_ms": 336.888047,
+        "max_ms": 687.436983,
+        "mean_wall_ms": 615.5903746666667
+      },
+      "scaledown-classify-1": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "scaledown/classify-1-20260928"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 537.3008023333333,
+        "median_ms": 387.922848,
+        "p95_ms": 822.1519401,
+        "min_ms": 353.579942,
+        "max_ms": 870.399617,
+        "mean_wall_ms": 686.680808
+      },
+      "cloudflare-clef-omni": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "cloudflare/clef-omni-20261009"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 381.20583899999997,
+        "median_ms": 368.289124,
+        "p95_ms": 425.65313499999996,
+        "min_ms": 343.301479,
+        "max_ms": 432.026914,
+        "mean_wall_ms": 534.406479
+      },
+      "openai-gpt-6-luna-decisions": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 0,
+        "errors": 3,
+        "correct_labels": 0,
+        "accuracy_denominator": 0,
+        "accuracy": {
+          "accuracy_pct": null,
+          "macro_f1_pct": null,
+          "correct": 0,
+          "valid": 0,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "green",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            },
+            {
+              "label": "blue",
+              "support": 0,
+              "predicted": 0,
+              "correct": 0,
+              "precision_pct": 0.0,
+              "recall_pct": 0.0,
+              "f1_pct": 0.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [],
+        "missing_model_metadata": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "mean_wall_ms": null
+      },
+      "cloudflare-clef-flash": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "cloudflare/clef-flash"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 536.795071,
+        "median_ms": 638.962998,
+        "p95_ms": 672.6349806,
+        "min_ms": 295.045903,
+        "max_ms": 676.376312,
+        "mean_wall_ms": 684.156938
+      },
+      "cloudflare-clef": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "cloudflare/clef"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 433.69633466666664,
+        "median_ms": 444.700704,
+        "p95_ms": 469.5150162,
+        "min_ms": 384.116138,
+        "max_ms": 472.272162,
+        "mean_wall_ms": 589.1230583333333
+      },
+      "typesafe-jev-latest": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "typesafe/jev-1.14-20261014"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 245.14954733333332,
+        "median_ms": 240.536591,
+        "p95_ms": 253.0370456,
+        "min_ms": 240.486066,
+        "max_ms": 254.425985,
+        "mean_wall_ms": 415.604156
+      },
+      "typesafe-jev-1.13": {
+        "planned": 3,
+        "attempts": 3,
+        "skipped": 0,
+        "valid_responses": 3,
+        "errors": 0,
+        "correct_labels": 3,
+        "accuracy_denominator": 3,
+        "accuracy": {
+          "accuracy_pct": 100.0,
+          "macro_f1_pct": 100.0,
+          "correct": 3,
+          "valid": 3,
+          "wrong": 0,
+          "classes": [
+            {
+              "label": "red",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "green",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            },
+            {
+              "label": "blue",
+              "support": 1,
+              "predicted": 1,
+              "correct": 1,
+              "precision_pct": 100.0,
+              "recall_pct": 100.0,
+              "f1_pct": 100.0
+            }
+          ],
+          "confusions": [],
+          "mistakes": []
+        },
+        "returned_models": [
+          "typesafe/jev-1.13-20260917"
+        ],
+        "missing_model_metadata": 0,
+        "mean_ms": 266.26553466666667,
+        "median_ms": 259.723046,
+        "p95_ms": 287.5534274,
+        "min_ms": 248.427866,
+        "max_ms": 290.645692,
+        "mean_wall_ms": 431.94041266666665
+      }
+    },
+    "paired": [
+      {
+        "left": "baseten-groundhog-1",
+        "right": "baseten-bison-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "microsoft-microsoft-decision-1.1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "liquid-d1.2-ultra",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "liquid-d1.2",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "heygen-heygen-decision-1-turbo",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "heygen-heygen-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-groundhog-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "microsoft-microsoft-decision-1.1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "liquid-d1.2-ultra",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "liquid-d1.2",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "heygen-heygen-decision-1-turbo",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "heygen-heygen-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-bison-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "liquid-d1.2-ultra",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "liquid-d1.2",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "heygen-heygen-decision-1-turbo",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "heygen-heygen-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "microsoft-microsoft-decision-1.1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "liquid-d1.2",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "heygen-heygen-decision-1-turbo",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "heygen-heygen-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2-ultra",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "heygen-heygen-decision-1-turbo",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "heygen-heygen-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1.2",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "heygen-heygen-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "morph-reflex",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "baseten-joey-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "cloudflare-clef",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1-turbo",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "perplexity-pplx-decider-flash-v1.3-free",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "morph-reflex",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "baseten-joey-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "heygen-heygen-decision-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "perplexity-pplx-decider-v1.3-free",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-v1.3-free",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "google-gemini-decision-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-v1.3-free",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "nace-ai-drex-max-finance",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "google-gemini-decision-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "morph-reflex",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max-finance",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "cloudflare-clairic",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "baseten-joey-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "morph-reflex",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "baseten-joey-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "cloudflare-clef",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clairic",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "liquid-d1-ultra-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-joey-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "liquid-d1-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra-latest",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "baseten-mammoth-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-latest",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "baseten-elephant-1",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-mammoth-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "nace-ai-drex-max",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "baseten-elephant-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "perplexity-pplx-decider-flash-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "nace-ai-drex-max",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "respan-span-02",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-flash-latest",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "liquid-d1-ultra",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "cloudflare-clef",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "respan-span-02",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "perplexity-pplx-decider-latest",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "liquid-d1-ultra",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "scaledown-classify-1",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "perplexity-pplx-decider-latest",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "scaledown-classify-1",
+        "right": "cloudflare-clef-omni",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "scaledown-classify-1",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "scaledown-classify-1",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "scaledown-classify-1",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "scaledown-classify-1",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "scaledown-classify-1",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-omni",
+        "right": "openai-gpt-6-luna-decisions",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-omni",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 3,
+        "left_faster": 2,
+        "right_faster": 1,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-omni",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-omni",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-omni",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "openai-gpt-6-luna-decisions",
+        "right": "cloudflare-clef-flash",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "openai-gpt-6-luna-decisions",
+        "right": "cloudflare-clef",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "openai-gpt-6-luna-decisions",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "openai-gpt-6-luna-decisions",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 0,
+        "left_faster": 0,
+        "right_faster": 0,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-flash",
+        "right": "cloudflare-clef",
+        "valid_pairs": 3,
+        "left_faster": 1,
+        "right_faster": 2,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-flash",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef-flash",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef",
+        "right": "typesafe-jev-latest",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "cloudflare-clef",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 0,
+        "right_faster": 3,
+        "ties": 0
+      },
+      {
+        "left": "typesafe-jev-latest",
+        "right": "typesafe-jev-1.13",
+        "valid_pairs": 3,
+        "left_faster": 3,
+        "right_faster": 0,
+        "ties": 0
+      }
+    ]
+  },
+  "filtered": {
+    "dropped_models": [
+      "perplexity-pplx-decider-flash-v1.2",
+      "perplexity-pplx-decider-v1.2",
+      "typesafe-jev-1.14"
+    ],
+    "reason": "versioned twin of a tested ~latest alias; rows removed after the run, no new calls"
+  }
+}

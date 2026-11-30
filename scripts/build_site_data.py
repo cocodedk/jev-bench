@@ -78,7 +78,7 @@ def build(root: Path = ROOT) -> int:
         artifacts.extend([(source / "results.json", f"{run_id}.json"), (source / "samples.csv", f"{run_id}.csv")])
     if not runs:
         raise ValueError("Select at least one published run")
-    serialized = json.dumps({"version": 1, "runs": runs, "groups": groups(runs, run_samples)}, indent=2, allow_nan=False) + "\n"
+    serialized = json.dumps({"version": 1, "runs": runs, "groups": groups(runs, run_samples, manifest.get("groups", {}))}, indent=2, allow_nan=False) + "\n"
     destination = root / "website" / "data"
     destination.mkdir(parents=True, exist_ok=True)
     expected = {"runs.json", *(name for _, name in artifacts)}

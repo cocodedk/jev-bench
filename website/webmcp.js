@@ -63,7 +63,7 @@ export async function registerPageTools(
 		{
 			name: "get_overall",
 			description:
-				"Read the overall ranking across the question types, with medals, prices, the best-value model, and each model's sanity-check outcome.",
+				"Read each overall ranking (text questions, image questions), with medals, prices, the best-value model, and each model's sanity-check outcome.",
 			keys: [],
 			readOnly: true,
 			run: () => controller.getOverall(),

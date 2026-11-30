@@ -44,11 +44,13 @@ class RankingTests(unittest.TestCase):
 
     def test_groups_combine_timed_and_sanity(self):
         timed = {"id": "t", "group": "g", "stage": "timed", "dataset": "decisions-noul", "models": [model("a", 50, 100, 0.0)]}
-        check = {"id": "s", "group": "g", "stage": "sanity", "dataset": "sanity-noul", "models": [model("a", 3, 90), model("z", 0, None)]}
+        check = {"id": "s", "group": "g", "stage": "sanity", "dataset": "sanity-noul", "cases": 3, "models": [model("a", 3, 90), model("z", 0, None)]}
         loose = {"id": "x", "models": [model("q", 1, 1)]}
         samples = {"s": [row("a"), row("z", False, None, status=404)]}
-        [group] = SR.groups([timed, check, loose], samples)
-        self.assertEqual((group["id"], group["question_types"], group["best_value"]), ("g", ["decisions-noul"], "a"))
-        self.assertEqual(group["sanity"], {"types": ["noul"], "models": [
+        [group] = SR.groups([timed, check, loose], samples, {"g": "Text questions"})
+        self.assertEqual((group["id"], group["title"], group["question_types"], group["best_value"]),
+                         ("g", "Text questions", ["decisions-noul"], "a"))
+        self.assertEqual(SR.groups([timed], {}, {})[0]["title"], "g")
+        self.assertEqual(group["sanity"], {"types": ["noul"], "cases": 3, "models": [
             {"name": "a", "label": "a", "outcomes": {"noul": "passed"}},
             {"name": "z", "label": "z", "outcomes": {"noul": "blocked by account privacy setting"}}]})

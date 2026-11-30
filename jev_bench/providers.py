@@ -7,11 +7,19 @@ import time
 import urllib.request
 from typing import Any
 
-from .config import Json, loads, object_value, text_value
+from .config import (
+    DECISIONS_ADAPTER,
+    IMAGE_FORMAT,
+    Json,
+    loads,
+    object_value,
+    text_value,
+)
 
-URLS = {"openrouter-decisions": "https://openrouter.ai/api/alpha/decisions",
+URLS = {DECISIONS_ADAPTER: "https://openrouter.ai/api/alpha/decisions",
         "classifier.dev": "https://classifier.dev/v1/classify"}
 MAX_RESPONSE_BYTES = 1024 * 1024
+IMAGE_REF = "state_image"  # providers read the name anywhere in the question text as a reference
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -20,15 +28,18 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def make_payload(model: Json, dataset: Json, text: str) -> Json:
-    if model["adapter"] == "openrouter-decisions":
+def make_payload(model: Json, dataset: Json, text: str, image: str | None = None) -> Json:
+    if model["adapter"] == DECISIONS_ADAPTER:
         kind, labels, criteria = dataset.get("type", "choice"), dataset["labels"], dataset.get("criteria")
         question: Json = {"type": kind, "instructions": dataset["instructions"]}
         if kind == "score":
             question["criteria"] = [criteria[label] if criteria else label for label in labels]
         elif kind == "choice" or criteria:
             question["criteria"] = {label: criteria[label] if criteria else None for label in labels}
-        return {"model": model["model"], "state": text, "questions": {"category": question}}
+        payload: Json = {"model": model["model"], "state": IMAGE_REF if image else text, "questions": {"category": question}}
+        if image:
+            payload["assets"] = {IMAGE_REF: {"type": "image", "format": IMAGE_FORMAT, "data_base64": image}}
+        return payload
     payload = {"model": model["model"], "inputs": [text], "labels": dataset["labels"],
                "instructions": dataset["instructions"], "tier": model.get("tier", "fast")}
     if "processing" in model:
@@ -52,7 +63,7 @@ def decode_result(model: Json, dataset: Json, raw: Any) -> Json:
         raise ValueError("Provider returned an error")
     labels = dataset["labels"]
     confidence: float | None
-    if model["adapter"] == "openrouter-decisions":
+    if model["adapter"] == DECISIONS_ADAPTER:
         answers = object_value(response.get("answers"), "answers")
         if set(answers) != {"category"}:
             raise ValueError("Response question IDs do not match")
@@ -99,16 +110,17 @@ def decode_result(model: Json, dataset: Json, raw: Any) -> Json:
     return {"label": label, "confidence": confidence, "returned_model": returned_model}
 
 
-def request_classification(model: Json, dataset: Json, text: str, timeout: float) -> Json:
+def request_classification(model: Json, dataset: Json, text: str, timeout: float,
+                           image: str | None = None) -> Json:
     headers = {"Content-Type": "application/json", "Accept": "application/json",
                "User-Agent": "jev-bench/0.1.0"}
-    if model["adapter"] == "openrouter-decisions":
+    if model["adapter"] == DECISIONS_ADAPTER:
         key = os.environ.get("OPENROUTER_API_KEY", "").strip()
         if not key or any(not 33 <= ord(c) <= 126 for c in key):
             raise ValueError("OPENROUTER_API_KEY is missing or invalid")
         headers["Authorization"] = f"Bearer {key}"
     started = time.perf_counter_ns()
-    payload = json.dumps(make_payload(model, dataset, text), allow_nan=False).encode()
+    payload = json.dumps(make_payload(model, dataset, text, image), allow_nan=False).encode()
     if len(payload) > 512 * 1024:
         raise ValueError("Request exceeds 512 KiB")
     request = urllib.request.Request(URLS[model["adapter"]], data=payload, headers=headers, method="POST")

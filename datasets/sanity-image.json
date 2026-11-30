@@ -1,0 +1,32 @@
+{
+  "name": "sanity-image",
+  "type": "choice",
+  "instructions": "The state is an image. Name the colour that fills it.",
+  "labels": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "criteria": {
+    "red": "The image is filled with red.",
+    "green": "The image is filled with green.",
+    "blue": "The image is filled with blue."
+  },
+  "cases": [
+    {
+      "id": "c2c063fe",
+      "image": "images/sanity-image/c2c063fe.png",
+      "expected": "red"
+    },
+    {
+      "id": "239eed24",
+      "image": "images/sanity-image/239eed24.png",
+      "expected": "green"
+    },
+    {
+      "id": "958507ad",
+      "image": "images/sanity-image/958507ad.png",
+      "expected": "blue"
+    }
+  ]
+}
