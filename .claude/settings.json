@@ -1,8 +1,5 @@
 {
   "skillOverrides": {
-    "webmcp": "on",
-    "llms-txt": "on",
-    "split-200": "on",
     "project-skill-trim": "off"
   }
 }
