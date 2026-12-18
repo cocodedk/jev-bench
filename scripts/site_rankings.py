@@ -41,19 +41,20 @@ def podium(ranked: list[dict[str, Any]]) -> dict[str, Any]:
 
 def overall(timed: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """A group may hold several runs of one question type; a model is timed once it has a median for every type."""
-    types = len({run["dataset"] for run in timed})
+    types = {run["dataset"] for run in timed}
     totals: dict[str, dict[str, Any]] = {}
     for run in timed:
         for model in run["models"]:
             total = totals.setdefault(model["name"], {"name": model["name"], "label": model["label"],
-                "price_per_m": model.get("price_per_m"), "correct_labels": 0, "planned": 0, "medians": []})
+                "price_per_m": model.get("price_per_m"), "correct_labels": 0, "planned": 0, "medians": [], "types": set()})
             total["correct_labels"] += model["correct_labels"]
             total["planned"] += model["planned"]
             total["medians"].append(model["median_ms"])
+            total["types"].add(run["dataset"])
     models = []
     for total in totals.values():
         medians = total.pop("medians")
-        complete = len(medians) == types and None not in medians
+        complete = total.pop("types") == types and None not in medians
         models.append({**total, "median_ms": mean(medians) if complete else None})
     return rank(models)
 

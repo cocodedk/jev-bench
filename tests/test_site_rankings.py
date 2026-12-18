@@ -42,6 +42,9 @@ class RankingTests(unittest.TestCase):
         [group] = SR.groups(runs, {"s1": [row("old")], "s2": [row("new")]}, {})
         self.assertEqual(group["question_types"], ["decisions-noul"])
         self.assertEqual([(m["name"], m["planned"], m["median_ms"]) for m in group["models"]], [("old", 50, 100), ("new", 50, 100)])
+        partial = SR.overall([{"dataset": "x", "models": [model("a", 1, 5)]}, {"dataset": "x", "models": [model("a", 1, 5)]},
+                              {"dataset": "y", "models": [model("b", 1, 5)]}])
+        self.assertEqual([m["median_ms"] for m in partial], [None, None])
         self.assertEqual((group["sanity"]["types"], [m["outcomes"] for m in group["sanity"]["models"]]),
                          (["noul"], [{"noul": "passed"}, {"noul": "passed"}]))
 
