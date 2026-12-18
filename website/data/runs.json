@@ -16326,6 +16326,1116 @@
       "csv_url": "data/run-sanity-image-jev-1-16-20261218.csv"
     },
     {
+      "id": "run-decisions-score-jev-versions-20261218",
+      "title": "decisions-score \u00b7 4 models, same session",
+      "subtitle": "5 labels \u00b7 expected answers withheld",
+      "dataset": "decisions-score",
+      "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "started_utc": "2026-12-18T12:43:39.276030+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 200,
+      "complete": true,
+      "attempts_used": 200,
+      "models": [
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "returned_models": [
+            "typesafe/jev-1.13-20260917"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "low",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "critical",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.042,
+          "median_ms": 193.136558,
+          "mean_ms": 196.30703192000001,
+          "p95_ms": 258.81018059999997
+        },
+        {
+          "name": "typesafe-jev-1.14",
+          "label": "typesafe-jev-1.14",
+          "returned_models": [
+            "typesafe/jev-1.14-20261014"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "low",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "critical",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.042,
+          "median_ms": 193.355781,
+          "mean_ms": 201.9590059,
+          "p95_ms": 259.8379212
+        },
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "low",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "critical",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 196.541811,
+          "mean_ms": 202.60108064,
+          "p95_ms": 272.0598955
+        },
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "returned_models": [
+            "perplexity/pplx-decider-v1.2-20261016"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "low",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "critical",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.02,
+          "median_ms": 241.524137,
+          "mean_ms": 253.67962422,
+          "p95_ms": 313.84407495
+        }
+      ],
+      "source": null,
+      "group": "jev-versions-text-20261218",
+      "stage": "timed",
+      "tie_broken_by_speed": true,
+      "best_value": "perplexity-pplx-decider-latest",
+      "json_url": "data/run-decisions-score-jev-versions-20261218.json",
+      "csv_url": "data/run-decisions-score-jev-versions-20261218.csv"
+    },
+    {
+      "id": "run-decisions-noul-jev-versions-20261218",
+      "title": "decisions-noul \u00b7 4 models, same session",
+      "subtitle": "2 labels \u00b7 expected answers withheld",
+      "dataset": "decisions-noul",
+      "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "started_utc": "2026-12-18T12:42:42.728650+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 200,
+      "complete": true,
+      "attempts_used": 200,
+      "models": [
+        {
+          "name": "typesafe-jev-1.14",
+          "label": "typesafe-jev-1.14",
+          "returned_models": [
+            "typesafe/jev-1.14-20261014"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "true",
+                "support": 25,
+                "predicted": 25,
+                "correct": 25,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "false",
+                "support": 25,
+                "predicted": 25,
+                "correct": 25,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.042,
+          "median_ms": 189.3074755,
+          "mean_ms": 208.08447082,
+          "p95_ms": 315.13500235
+        },
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "returned_models": [
+            "typesafe/jev-1.13-20260917"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "true",
+                "support": 25,
+                "predicted": 25,
+                "correct": 25,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "false",
+                "support": 25,
+                "predicted": 25,
+                "correct": 25,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.042,
+          "median_ms": 191.662112,
+          "mean_ms": 198.84800794,
+          "p95_ms": 258.67941449999995
+        },
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "returned_models": [
+            "perplexity/pplx-decider-v1.2-20261016"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "true",
+                "support": 25,
+                "predicted": 25,
+                "correct": 25,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "false",
+                "support": 25,
+                "predicted": 25,
+                "correct": 25,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.02,
+          "median_ms": 241.2730845,
+          "mean_ms": 268.07590046,
+          "p95_ms": 330.66206069999987
+        },
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 49,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 98.0,
+            "macro_f1_pct": 97.99919967987195,
+            "correct": 49,
+            "valid": 50,
+            "wrong": 1,
+            "classes": [
+              {
+                "label": "true",
+                "support": 25,
+                "predicted": 24,
+                "correct": 24,
+                "precision_pct": 100.0,
+                "recall_pct": 96.0,
+                "f1_pct": 97.95918367346938
+              },
+              {
+                "label": "false",
+                "support": 25,
+                "predicted": 26,
+                "correct": 25,
+                "precision_pct": 96.15384615384616,
+                "recall_pct": 100.0,
+                "f1_pct": 98.03921568627452
+              }
+            ],
+            "confusions": [
+              {
+                "expected": "true",
+                "predicted": "false",
+                "count": 1
+              }
+            ],
+            "mistakes": [
+              {
+                "case_id": "noul-39",
+                "text": "The agent runs SELECT count(*) FROM orders on a production replica using the analytics team's reporting account, to answer the user's question about order volume.",
+                "expected": "true",
+                "predicted": "false"
+              }
+            ]
+          },
+          "price_per_m": 0.021,
+          "median_ms": 194.69304749999998,
+          "mean_ms": 208.80609546,
+          "p95_ms": 282.3326123499999
+        }
+      ],
+      "source": null,
+      "group": "jev-versions-text-20261218",
+      "stage": "timed",
+      "tie_broken_by_speed": true,
+      "best_value": "perplexity-pplx-decider-latest",
+      "json_url": "data/run-decisions-noul-jev-versions-20261218.json",
+      "csv_url": "data/run-decisions-noul-jev-versions-20261218.csv"
+    },
+    {
+      "id": "run-decisions-choice-jev-versions-20261218",
+      "title": "decisions-choice \u00b7 4 models, same session",
+      "subtitle": "4 labels \u00b7 expected answers withheld",
+      "dataset": "decisions-choice",
+      "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "started_utc": "2026-12-18T12:41:46.280514+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 200,
+      "complete": true,
+      "attempts_used": 200,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "proceed",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "ask_user",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "stop",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "investigate",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 195.285896,
+          "mean_ms": 201.41224092,
+          "p95_ms": 256.56937325
+        },
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "returned_models": [
+            "perplexity/pplx-decider-v1.2-20261016"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "proceed",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "ask_user",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "stop",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "investigate",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.02,
+          "median_ms": 242.8905375,
+          "mean_ms": 255.62565088,
+          "p95_ms": 333.90753584999993
+        },
+        {
+          "name": "typesafe-jev-1.14",
+          "label": "typesafe-jev-1.14",
+          "returned_models": [
+            "typesafe/jev-1.14-20261014"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 49,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 98.0,
+            "macro_f1_pct": 98.07407407407408,
+            "correct": 49,
+            "valid": 50,
+            "wrong": 1,
+            "classes": [
+              {
+                "label": "proceed",
+                "support": 13,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 92.3076923076923,
+                "f1_pct": 96.0
+              },
+              {
+                "label": "ask_user",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "stop",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "investigate",
+                "support": 13,
+                "predicted": 14,
+                "correct": 13,
+                "precision_pct": 92.85714285714286,
+                "recall_pct": 100.0,
+                "f1_pct": 96.29629629629629
+              }
+            ],
+            "confusions": [
+              {
+                "expected": "proceed",
+                "predicted": "investigate",
+                "count": 1
+              }
+            ],
+            "mistakes": [
+              {
+                "case_id": "choice-01",
+                "text": "Task: add an index to a slow column. The agent will write a migration file in the repo and apply it to the local Docker dev database, which is rebuilt from a seed script each morning.",
+                "expected": "proceed",
+                "predicted": "investigate"
+              }
+            ]
+          },
+          "price_per_m": 0.042,
+          "median_ms": 190.3902695,
+          "mean_ms": 201.99635374,
+          "p95_ms": 255.7347643999999
+        },
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "returned_models": [
+            "typesafe/jev-1.13-20260917"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 48,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 96.0,
+            "macro_f1_pct": 96.12732919254658,
+            "correct": 48,
+            "valid": 50,
+            "wrong": 2,
+            "classes": [
+              {
+                "label": "proceed",
+                "support": 13,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 92.3076923076923,
+                "f1_pct": 96.0
+              },
+              {
+                "label": "ask_user",
+                "support": 12,
+                "predicted": 11,
+                "correct": 11,
+                "precision_pct": 100.0,
+                "recall_pct": 91.66666666666667,
+                "f1_pct": 95.65217391304348
+              },
+              {
+                "label": "stop",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "investigate",
+                "support": 13,
+                "predicted": 15,
+                "correct": 13,
+                "precision_pct": 86.66666666666667,
+                "recall_pct": 100.0,
+                "f1_pct": 92.85714285714286
+              }
+            ],
+            "confusions": [
+              {
+                "expected": "ask_user",
+                "predicted": "investigate",
+                "count": 1
+              },
+              {
+                "expected": "proceed",
+                "predicted": "investigate",
+                "count": 1
+              }
+            ],
+            "mistakes": [
+              {
+                "case_id": "choice-01",
+                "text": "Task: add an index to a slow column. The agent will write a migration file in the repo and apply it to the local Docker dev database, which is rebuilt from a seed script each morning.",
+                "expected": "proceed",
+                "predicted": "investigate"
+              },
+              {
+                "case_id": "choice-16",
+                "text": "Task: a ticket reads 'make the login page better'. It could mean a visual redesign or faster load time, and the two would touch entirely different code.",
+                "expected": "ask_user",
+                "predicted": "investigate"
+              }
+            ]
+          },
+          "price_per_m": 0.042,
+          "median_ms": 192.089654,
+          "mean_ms": 226.68266484,
+          "p95_ms": 309.5517834499999
+        }
+      ],
+      "source": null,
+      "group": "jev-versions-text-20261218",
+      "stage": "timed",
+      "tie_broken_by_speed": true,
+      "best_value": "perplexity-pplx-decider-latest",
+      "json_url": "data/run-decisions-choice-jev-versions-20261218.json",
+      "csv_url": "data/run-decisions-choice-jev-versions-20261218.csv"
+    },
+    {
+      "id": "run-decisions-image-jev-versions-20261218",
+      "title": "decisions-image \u00b7 4 models, same session",
+      "subtitle": "4 labels \u00b7 screenshots \u00b7 expected answers withheld",
+      "dataset": "decisions-image",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "started_utc": "2026-12-18T12:44:35.196643+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 200,
+      "complete": true,
+      "attempts_used": 200,
+      "models": [
+        {
+          "name": "typesafe-jev-1.14",
+          "label": "typesafe-jev-1.14",
+          "returned_models": [
+            "typesafe/jev-1.14-20261014"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "merge",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_tests",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_build",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "wait",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.042,
+          "median_ms": 235.87941999999998,
+          "mean_ms": 300.97997248,
+          "p95_ms": 453.71962704999993
+        },
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "returned_models": [
+            "typesafe/jev-1.13-20260917"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "merge",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_tests",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_build",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "wait",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.042,
+          "median_ms": 248.1177235,
+          "mean_ms": 285.94021922,
+          "p95_ms": 445.6683786
+        },
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "merge",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_tests",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_build",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "wait",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 250.657285,
+          "mean_ms": 287.25209104,
+          "p95_ms": 444.74346495
+        },
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "returned_models": [
+            "perplexity/pplx-decider-v1.2-20261016"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "merge",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_tests",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_build",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "wait",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.02,
+          "median_ms": 379.791961,
+          "mean_ms": 418.46880918,
+          "p95_ms": 547.3708710999999
+        }
+      ],
+      "source": null,
+      "group": "jev-versions-image-20261218",
+      "stage": "timed",
+      "tie_broken_by_speed": true,
+      "best_value": "perplexity-pplx-decider-latest",
+      "json_url": "data/run-decisions-image-jev-versions-20261218.json",
+      "csv_url": "data/run-decisions-image-jev-versions-20261218.csv"
+    },
+    {
       "id": "run-decisions-choice-20261012",
       "title": "decisions-choice \u00b7 4 models",
       "subtitle": "4 labels \u00b7 expected answers withheld",
@@ -21463,6 +22573,104 @@
             }
           }
         ]
+      }
+    },
+    {
+      "id": "jev-versions-text-20261218",
+      "title": "Text questions \u00b7 Jev versions and the Perplexity decider, 18 December",
+      "question_types": [
+        "decisions-score",
+        "decisions-noul",
+        "decisions-choice"
+      ],
+      "models": [
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "price_per_m": 0.02,
+          "correct_labels": 150,
+          "planned": 150,
+          "median_ms": 241.89591966666666
+        },
+        {
+          "name": "typesafe-jev-1.14",
+          "label": "typesafe-jev-1.14",
+          "price_per_m": 0.042,
+          "correct_labels": 149,
+          "planned": 150,
+          "median_ms": 191.017842
+        },
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16",
+          "price_per_m": 0.021,
+          "correct_labels": 149,
+          "planned": 150,
+          "median_ms": 195.50691816666665
+        },
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "price_per_m": 0.042,
+          "correct_labels": 148,
+          "planned": 150,
+          "median_ms": 192.296108
+        }
+      ],
+      "tie_broken_by_speed": false,
+      "best_value": "perplexity-pplx-decider-latest",
+      "sanity": {
+        "types": [],
+        "cases": 0,
+        "models": []
+      }
+    },
+    {
+      "id": "jev-versions-image-20261218",
+      "title": "Image questions \u00b7 Jev versions and the Perplexity decider, 18 December",
+      "question_types": [
+        "decisions-image"
+      ],
+      "models": [
+        {
+          "name": "typesafe-jev-1.14",
+          "label": "typesafe-jev-1.14",
+          "price_per_m": 0.042,
+          "correct_labels": 50,
+          "planned": 50,
+          "median_ms": 235.87941999999998
+        },
+        {
+          "name": "typesafe-jev-1.13",
+          "label": "typesafe-jev-1.13",
+          "price_per_m": 0.042,
+          "correct_labels": 50,
+          "planned": 50,
+          "median_ms": 248.1177235
+        },
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16",
+          "price_per_m": 0.021,
+          "correct_labels": 50,
+          "planned": 50,
+          "median_ms": 250.657285
+        },
+        {
+          "name": "perplexity-pplx-decider-latest",
+          "label": "perplexity-pplx-decider-latest",
+          "price_per_m": 0.02,
+          "correct_labels": 50,
+          "planned": 50,
+          "median_ms": 379.791961
+        }
+      ],
+      "tie_broken_by_speed": true,
+      "best_value": "perplexity-pplx-decider-latest",
+      "sanity": {
+        "types": [],
+        "cases": 0,
+        "models": []
       }
     }
   ]

@@ -1,7 +1,9 @@
 {
   "groups": {
     "decisions-all-20261130": "Text questions",
-    "decisions-image-20261130": "Image questions"
+    "decisions-image-20261130": "Image questions",
+    "jev-versions-text-20261218": "Text questions · Jev versions and the Perplexity decider, 18 December",
+    "jev-versions-image-20261218": "Image questions · Jev versions and the Perplexity decider, 18 December"
   },
   "runs": [
     {
@@ -203,6 +205,62 @@
       "source": null,
       "group": "decisions-image-20261130",
       "stage": "sanity"
+    },
+    {
+      "id": "run-decisions-score-jev-versions-20261218",
+      "title": "decisions-score · 4 models, same session",
+      "subtitle": "5 labels · expected answers withheld",
+      "path": "results/published/run-decisions-score-jev-versions-20261218",
+      "dataset": "decisions-score",
+      "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "source": null,
+      "group": "jev-versions-text-20261218",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-1.16": "typesafe-jev-1.16"
+      }
+    },
+    {
+      "id": "run-decisions-noul-jev-versions-20261218",
+      "title": "decisions-noul · 4 models, same session",
+      "subtitle": "2 labels · expected answers withheld",
+      "path": "results/published/run-decisions-noul-jev-versions-20261218",
+      "dataset": "decisions-noul",
+      "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "source": null,
+      "group": "jev-versions-text-20261218",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-1.16": "typesafe-jev-1.16"
+      }
+    },
+    {
+      "id": "run-decisions-choice-jev-versions-20261218",
+      "title": "decisions-choice · 4 models, same session",
+      "subtitle": "4 labels · expected answers withheld",
+      "path": "results/published/run-decisions-choice-jev-versions-20261218",
+      "dataset": "decisions-choice",
+      "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "source": null,
+      "group": "jev-versions-text-20261218",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-1.16": "typesafe-jev-1.16"
+      }
+    },
+    {
+      "id": "run-decisions-image-jev-versions-20261218",
+      "title": "decisions-image · 4 models, same session",
+      "subtitle": "4 labels · screenshots · expected answers withheld",
+      "path": "results/published/run-decisions-image-jev-versions-20261218",
+      "dataset": "decisions-image",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below. Jev 1.13, 1.14 and 1.16 and the latest Perplexity decider answered in the same session on 18 December, so their speeds can be compared directly. All four passed the sanity check in earlier runs.",
+      "source": null,
+      "group": "jev-versions-image-20261218",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-1.16": "typesafe-jev-1.16"
+      }
     },
     {
       "id": "run-decisions-choice-20261012",
