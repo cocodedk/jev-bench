@@ -2,8 +2,8 @@
   "groups": {
     "decisions-all-20261130": "Text questions",
     "decisions-image-20261130": "Image questions",
-    "jev-versions-text-20261218": "Text questions · Jev versions and the Perplexity decider, 18 December",
-    "jev-versions-image-20261218": "Image questions · Jev versions and the Perplexity decider, 18 December"
+    "jev-versions-text-20261218": "Text questions · Jev versions and the Perplexity decider",
+    "jev-versions-image-20261218": "Image questions · Jev versions and the Perplexity decider"
   },
   "runs": [
     {

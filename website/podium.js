@@ -120,7 +120,8 @@ export function renderOverall(groups) {
 		heading.id = `overall-heading-${index}`;
 		root.setAttribute("aria-labelledby", heading.id);
 		root.dataset.group = group.id;
-		part(root, "overall-eyebrow").textContent = group.title.toUpperCase();
+		part(root, "overall-eyebrow").textContent =
+			`${group.title} · run ${group.run_dates.map(day).join(" and ")}`.toUpperCase();
 		part(root, "overall-caption").textContent =
 			`Overall ranking across ${group.models[0].planned} answers: most correct first; equal scores go to the faster average median time`;
 		winnerLine(part(root, "overall-winner"), group);
@@ -132,11 +133,20 @@ export function renderOverall(groups) {
 	byId("overall-groups").replaceChildren(...sections);
 }
 
+const day = (date) =>
+	new Date(date).toLocaleDateString("en-GB", {
+		day: "numeric",
+		month: "short",
+		year: "numeric",
+		timeZone: "UTC",
+	});
+
 function groupSnapshot(group) {
 	return {
 		group_id: group.id,
 		title: group.title,
 		question_types: [...group.question_types],
+		run_dates: [...group.run_dates],
 		tie_broken_by_speed: group.tie_broken_by_speed,
 		best_value: group.best_value,
 		models: group.models.map((model, index) => ({

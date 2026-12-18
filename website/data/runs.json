@@ -21579,6 +21579,10 @@
         "decisions-noul",
         "decisions-choice"
       ],
+      "run_dates": [
+        "2026-11-30",
+        "2026-12-18"
+      ],
       "models": [
         {
           "name": "perplexity-pplx-decider-latest",
@@ -22177,6 +22181,10 @@
       "question_types": [
         "decisions-image"
       ],
+      "run_dates": [
+        "2026-11-30",
+        "2026-12-18"
+      ],
       "models": [
         {
           "name": "typesafe-jev-1.13",
@@ -22577,11 +22585,14 @@
     },
     {
       "id": "jev-versions-text-20261218",
-      "title": "Text questions \u00b7 Jev versions and the Perplexity decider, 18 December",
+      "title": "Text questions \u00b7 Jev versions and the Perplexity decider",
       "question_types": [
         "decisions-score",
         "decisions-noul",
         "decisions-choice"
+      ],
+      "run_dates": [
+        "2026-12-18"
       ],
       "models": [
         {
@@ -22627,9 +22638,12 @@
     },
     {
       "id": "jev-versions-image-20261218",
-      "title": "Image questions \u00b7 Jev versions and the Perplexity decider, 18 December",
+      "title": "Image questions \u00b7 Jev versions and the Perplexity decider",
       "question_types": [
         "decisions-image"
+      ],
+      "run_dates": [
+        "2026-12-18"
       ],
       "models": [
         {
