@@ -89,6 +89,7 @@ def groups(runs: list[dict[str, Any]], samples: dict[str, list[dict[str, Any]]],
         members = [run for run in runs if run.get("group") == group]
         timed = [run for run in members if run.get("stage") == TIMED]
         ranked = overall(timed)
-        built.append({"id": group, "title": titles.get(group, group), "question_types": list(dict.fromkeys(run["dataset"] for run in timed)), "models": ranked,
+        built.append({"id": group, "title": titles.get(group, group), "question_types": list(dict.fromkeys(run["dataset"] for run in timed)),
+            "run_dates": sorted({run["started_utc"][:10] for run in timed}), "models": ranked,
             **podium(ranked), "sanity": sanity([run for run in members if run.get("stage") == SANITY], samples)})
     return built
