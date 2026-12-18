@@ -2,7 +2,7 @@
 
 A classifier workbench for repeatable API experiments: configure models and datasets, measure request latency and label correctness, and publish selected results.
 
-**[Explore the results](https://jev-bench.cocode.dk/)** · [Jev classification accuracy](results/published/run-banking77-20260921/RESULTS.md) · [Latest OpenRouter comparison](results/baseline-workbench-2026-09-21/RESULTS.md) · [Jev vs. Laya](results/baseline-classifier-models-2026-09-21/RESULTS.md)
+**[Explore the results](https://jev-bench.cocode.dk/)** · [Jev classification accuracy](results/published/run-banking77-jev-1-16-20261218/RESULTS.md) · [Latest OpenRouter comparison](results/baseline-workbench-2026-09-21/RESULTS.md) · [Jev vs. Laya](results/baseline-classifier-models-2026-09-21/RESULTS.md)
 
 ## Run an experiment
 
@@ -65,7 +65,7 @@ All models receive the same instructions, labels, and case text; expected answer
 
 ## Jev classification accuracy
 
-**77.9% accuracy (240/308 correct), 76.4% macro F1, and 68 wrong labels** on a fixed [BANKING77](https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data) test sample; all measured requests were valid, and the returned model was `typesafe/jev-1.13-20260917` through OpenRouter on 21 September 2026.
+**80.5% accuracy (248/308 correct), 79.6% macro F1, and 60 wrong labels** on a fixed [BANKING77](https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data) test sample; all measured requests were valid, and the returned model was `typesafe/jev-1.16-20261216` through OpenRouter on 18 December 2026. Jev 1.13 (`typesafe/jev-1.13-20260917`) matched 240 of 308 labels (77.9% accuracy, 76.4% macro F1) on the same sample on 21 September 2026.
 
 The run uses four messages from each of 77 English banking intents, selected before inference by deterministic SHA256 ranking with seed 42. The original labels and texts are preserved; the model receives generic classification instructions and all label names, with no demonstrations or expected answers. This is a 308-case subset of the 3,080-case test split, and pretraining exposure is unknown; these numbers describe this task and prompt, not universal classification accuracy. Four cases per class are too few to treat individual class rankings as reliable estimates.
 

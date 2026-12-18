@@ -28,10 +28,25 @@ class RankingTests(unittest.TestCase):
         self.assertEqual(SR.podium([]), {"tie_broken_by_speed": False, "best_value": None})
 
     def test_overall_sums_and_averages_medians(self):
-        runs = [{"models": [model("a", 50, 100), model("b", 49, 300)]}, {"models": [model("a", 48, 200), model("b", 50, None)]}]
+        runs = [{"dataset": "x", "models": [model("a", 50, 100), model("b", 49, 300)]},
+                {"dataset": "y", "models": [model("a", 48, 200), model("b", 50, None)]}]
         ranked = SR.overall(runs)
         self.assertEqual([(m["name"], m["correct_labels"], m["planned"], m["median_ms"]) for m in ranked],
                          [("b", 99, 100, None), ("a", 98, 100, 150)])
+
+    def test_a_model_run_later_joins_the_group(self):
+        def run(run_id, stage, dataset, name):
+            return {"id": run_id, "group": "g", "stage": stage, "dataset": dataset, "cases": 3, "models": [model(name, 50, 100)]}
+        runs = [run("t1", "timed", "decisions-noul", "old"), run("t2", "timed", "decisions-noul", "new"),
+                run("s1", "sanity", "sanity-noul", "old"), run("s2", "sanity", "sanity-noul", "new")]
+        [group] = SR.groups(runs, {"s1": [row("old")], "s2": [row("new")]}, {})
+        self.assertEqual(group["question_types"], ["decisions-noul"])
+        self.assertEqual([(m["name"], m["planned"], m["median_ms"]) for m in group["models"]], [("old", 50, 100), ("new", 50, 100)])
+        partial = SR.overall([{"dataset": "x", "models": [model("a", 1, 5)]}, {"dataset": "x", "models": [model("a", 1, 5)]},
+                              {"dataset": "y", "models": [model("b", 1, 5)]}])
+        self.assertEqual([m["median_ms"] for m in partial], [None, None])
+        self.assertEqual((group["sanity"]["types"], [m["outcomes"] for m in group["sanity"]["models"]]),
+                         (["noul"], [{"noul": "passed"}, {"noul": "passed"}]))
 
     def test_sanity_outcomes(self):
         self.assertEqual(SR.sanity_outcome([row("m"), row("m", False, None, status=404)]), "blocked by account privacy setting")

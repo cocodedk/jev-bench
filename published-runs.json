@@ -13,6 +13,20 @@
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
       "source": null,
       "group": "decisions-all-20261130",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-decisions-score-jev-1-16-20261218",
+      "title": "decisions-score · Jev 1.16",
+      "subtitle": "5 labels · expected answers withheld",
+      "path": "results/published/run-decisions-score-jev-1-16-20261218",
+      "dataset": "decisions-score",
+      "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "source": null,
+      "group": "decisions-all-20261130",
       "stage": "timed"
     },
     {
@@ -22,6 +36,20 @@
       "path": "results/published/run-decisions-noul-all-20261130",
       "dataset": "decisions-noul",
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-decisions-noul-jev-1-16-20261218",
+      "title": "decisions-noul · Jev 1.16",
+      "subtitle": "2 labels · expected answers withheld",
+      "path": "results/published/run-decisions-noul-jev-1-16-20261218",
+      "dataset": "decisions-noul",
+      "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
       "source": null,
       "group": "decisions-all-20261130",
       "stage": "timed"
@@ -35,6 +63,20 @@
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
       "source": null,
       "group": "decisions-all-20261130",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-decisions-choice-jev-1-16-20261218",
+      "title": "decisions-choice · Jev 1.16",
+      "subtitle": "4 labels · expected answers withheld",
+      "path": "results/published/run-decisions-choice-jev-1-16-20261218",
+      "dataset": "decisions-choice",
+      "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "source": null,
+      "group": "decisions-all-20261130",
       "stage": "timed"
     },
     {
@@ -44,6 +86,20 @@
       "path": "results/published/run-sanity-score-20261130",
       "dataset": "sanity-score",
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-sanity-score-jev-1-16-20261218",
+      "title": "sanity-score · Jev 1.16",
+      "subtitle": "5 labels · expected answers withheld",
+      "path": "results/published/run-sanity-score-jev-1-16-20261218",
+      "dataset": "sanity-score",
+      "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
       "source": null,
       "group": "decisions-all-20261130",
       "stage": "sanity"
@@ -57,6 +113,20 @@
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
       "source": null,
       "group": "decisions-all-20261130",
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-sanity-noul-jev-1-16-20261218",
+      "title": "sanity-noul · Jev 1.16",
+      "subtitle": "2 labels · expected answers withheld",
+      "path": "results/published/run-sanity-noul-jev-1-16-20261218",
+      "dataset": "sanity-noul",
+      "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
+      "source": null,
+      "group": "decisions-all-20261130",
       "stage": "sanity"
     },
     {
@@ -66,6 +136,20 @@
       "path": "results/published/run-sanity-choice-20261130",
       "dataset": "sanity-choice",
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-sanity-choice-jev-1-16-20261218",
+      "title": "sanity-choice · Jev 1.16",
+      "subtitle": "4 labels · expected answers withheld",
+      "path": "results/published/run-sanity-choice-jev-1-16-20261218",
+      "dataset": "sanity-choice",
+      "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
       "source": null,
       "group": "decisions-all-20261130",
       "stage": "sanity"
@@ -79,6 +163,20 @@
       "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 1000 recorded attempts; inspect accuracy and individual mistakes below. Only the 20 distinct models that passed every image sanity case; ~latest aliases kept, their versioned twins left out before the run. One clef call timed out.",
       "source": null,
       "group": "decisions-image-20261130",
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-decisions-image-jev-1-16-20261218",
+      "title": "decisions-image · Jev 1.16",
+      "subtitle": "4 labels · screenshots · expected answers withheld",
+      "path": "results/published/run-decisions-image-jev-1-16-20261218",
+      "dataset": "decisions-image",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care. Jev 1.16 answered this set four times on 18 December, with medians of 387, 216, 388 and 390 ms; this run is the last of the four.",
+      "source": null,
+      "group": "decisions-image-20261130",
       "stage": "timed"
     },
     {
@@ -88,6 +186,20 @@
       "path": "results/published/run-sanity-image-20261130",
       "dataset": "sanity-image",
       "notes": "3 solid-colour images; models naming every colour correctly went on to the 50-screenshot run. Only the 33 decision models that accept image input were tested. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, span-02); HTTP 400 = clairic is extraction-only; the Liquid models named the wrong colour. Versioned twins of tested ~latest aliases were removed after the run.",
+      "source": null,
+      "group": "decisions-image-20261130",
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
+    },
+    {
+      "id": "run-sanity-image-jev-1-16-20261218",
+      "title": "sanity-image · Jev 1.16",
+      "subtitle": "3 labels · solid-colour images · expected answers withheld",
+      "path": "results/published/run-sanity-image-jev-1-16-20261218",
+      "dataset": "sanity-image",
+      "notes": "3 solid-colour images, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
       "source": null,
       "group": "decisions-image-20261130",
       "stage": "sanity"
@@ -118,6 +230,21 @@
       "dataset": "decisions-score",
       "notes": "50 labeled cases, 1 round(s), 200 recorded attempts; inspect accuracy and individual mistakes below.",
       "source": null
+    },
+    {
+      "id": "run-banking77-jev-1-16-20261218",
+      "title": "BANKING77 · Jev 1.16",
+      "subtitle": "77 labels · expected answers withheld",
+      "path": "results/published/run-banking77-jev-1-16-20261218",
+      "dataset": "banking77-test-sample-308",
+      "notes": "308 labeled cases, 1 round(s), 309 recorded attempts; inspect accuracy and individual mistakes below.",
+      "source": {
+        "name": "BANKING77",
+        "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv",
+        "credit": "Inigo Casanueva, Tadas Temcinas, Daniela Gerz, Matthew Henderson, Ivan Vulic; PolyAI",
+        "license": "CC-BY-4.0",
+        "note": "One English banking-domain sample, four test messages per intent; not the full official benchmark. Pretraining exposure is unknown; no training examples or in-context examples supplied."
+      }
     },
     {
       "id": "run-banking77-20260921",

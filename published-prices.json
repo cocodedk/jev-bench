@@ -47,7 +47,8 @@
     "respan/span-01-lite:free": 0,
     "jaredpalmer/kev-4b": 0.042,
     "~typesafe/jev-latest": 0.042,
-    "typesafe/jev-1.13": 0.042
+    "typesafe/jev-1.13": 0.042,
+    "typesafe/jev-1.16": 0.021
   },
-  "note": "null means the model is priced per request, not per token"
+  "note": "null means the model is priced per request, not per token; typesafe/jev-1.16 was retrieved on 2026-12-18"
 }
