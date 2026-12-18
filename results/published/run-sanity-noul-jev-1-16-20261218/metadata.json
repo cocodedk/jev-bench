@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "benchmark_version": "0.1.0",
-  "started_utc": "2026-12-18T12:00:28.022814+00:00",
+  "started_utc": "2026-12-18T12:07:37.252937+00:00",
   "python": "3.14.4",
   "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
   "config": {
@@ -10,7 +10,7 @@
     "seed": 42,
     "timeout_seconds": 30,
     "max_seconds": 3600,
-    "dataset": "/home/agent/projects/jev-bench/datasets/sanity-noul.json",
+    "dataset": "../datasets/sanity-noul.json",
     "models": [
       {
         "name": "typesafe-jev-1.16",
@@ -49,7 +49,7 @@
       }
     ]
   },
-  "experiment_sha256": "17ee0b11e1958338468d00df7699863f8974621014b758d0c18767bb198997fd",
+  "experiment_sha256": "3bd792ee7c26233ba580bcfc823ed3b464812f5fc42f8dce037dc92e969d4529",
   "dataset_sha256": "04823b3dcb759bddde22710d03af690a4c7da03a81b87f43c4decc42d251b1e0",
   "source_sha256": {
     "__init__.py": "835988cd49be2e643d7c158af03c6bd516bcf9aba64bed5e2e7be23e97a6b6f0",

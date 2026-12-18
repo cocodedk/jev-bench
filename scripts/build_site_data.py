@@ -63,7 +63,7 @@ def build(root: Path = ROOT) -> int:
             if accuracy is None and samples is not None:
                 rows = [row for row in samples if row.get("model_name", row.get("provider")) == name]
                 accuracy = classification_metrics(rows, result.get("dataset", {}).get("labels"))
-            models.append({"name": name, "label": LABELS.get(name, name),
+            models.append({"name": name, "label": entry.get("labels", {}).get(name, LABELS.get(name, name)),
                 "returned_models": stats["models"] if legacy else stats["returned_models"],
                 "planned": stats.get("planned", planned), "valid_responses": stats["valid_responses"],
                 "correct_labels": stats["correct_labels"], "errors": stats["errors"],

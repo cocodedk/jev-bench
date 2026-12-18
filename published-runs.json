@@ -13,7 +13,10 @@
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
       "source": null,
       "group": "decisions-all-20261130",
-      "stage": "timed"
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-decisions-score-jev-1-16-20261218",
@@ -35,7 +38,10 @@
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
       "source": null,
       "group": "decisions-all-20261130",
-      "stage": "timed"
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-decisions-noul-jev-1-16-20261218",
@@ -57,7 +63,10 @@
       "notes": "50 labeled cases, 1 round(s), 1250 recorded attempts; inspect accuracy and individual mistakes below. Only the 25 distinct models that passed every sanity case; ~latest aliases kept, their versioned twins removed after the run (no new calls).",
       "source": null,
       "group": "decisions-all-20261130",
-      "stage": "timed"
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-decisions-choice-jev-1-16-20261218",
@@ -79,7 +88,10 @@
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
       "source": null,
       "group": "decisions-all-20261130",
-      "stage": "sanity"
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-sanity-score-jev-1-16-20261218",
@@ -101,7 +113,10 @@
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
       "source": null,
       "group": "decisions-all-20261130",
-      "stage": "sanity"
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-sanity-noul-jev-1-16-20261218",
@@ -123,7 +138,10 @@
       "notes": "3 labeled cases, 1 round(s), 120 recorded attempts; inspect accuracy and individual mistakes below. Sanity gate: 3 audited cases per question type; models answering all correctly went on to the 50-case run. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, parallel decisions-fast, span-02, the three span-01 entries, kev-4b, lingdt-decision-fast); HTTP 400 = clairic is extraction-only; HTTP 429 = Baseten rate limit. Versioned twins of tested ~latest aliases were removed after the run.",
       "source": null,
       "group": "decisions-all-20261130",
-      "stage": "sanity"
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-sanity-choice-jev-1-16-20261218",
@@ -145,7 +163,10 @@
       "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 1000 recorded attempts; inspect accuracy and individual mistakes below. Only the 20 distinct models that passed every image sanity case; ~latest aliases kept, their versioned twins left out before the run. One clef call timed out.",
       "source": null,
       "group": "decisions-image-20261130",
-      "stage": "timed"
+      "stage": "timed",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-decisions-image-jev-1-16-20261218",
@@ -153,7 +174,7 @@
       "subtitle": "4 labels · screenshots · expected answers withheld",
       "path": "results/published/run-decisions-image-jev-1-16-20261218",
       "dataset": "decisions-image",
-      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care. Jev 1.16 answered this set four times on 18 December, with medians of 387, 216, 388 and 390 ms; this run is the last of the four.",
       "source": null,
       "group": "decisions-image-20261130",
       "stage": "timed"
@@ -167,7 +188,10 @@
       "notes": "3 solid-colour images; models naming every colour correctly went on to the 50-screenshot run. Only the 33 decision models that accept image input were tested. HTTP 404 = blocked by this account's zero-data-retention privacy setting (gpt-6-luna-decisions, both HeyGen models, span-02); HTTP 400 = clairic is extraction-only; the Liquid models named the wrong colour. Versioned twins of tested ~latest aliases were removed after the run.",
       "source": null,
       "group": "decisions-image-20261130",
-      "stage": "sanity"
+      "stage": "sanity",
+      "labels": {
+        "typesafe-jev-latest": "typesafe-jev-latest · Jev 1.14"
+      }
     },
     {
       "id": "run-sanity-image-jev-1-16-20261218",

@@ -1,4 +1,4 @@
 adapter,case_id,confidence,expected,label,latency_ms,model_name,ok,pair,requested_model,returned_model,text,wall_ms,warmup
-openrouter-decisions,239eed24,1.0,green,green,319.800482,typesafe-jev-1.16,True,0,typesafe/jev-1.16,typesafe/jev-1.16-20261216,images/sanity-image/239eed24.png,413.546715,False
-openrouter-decisions,c2c063fe,1.0,red,red,350.232307,typesafe-jev-1.16,True,1,typesafe/jev-1.16,typesafe/jev-1.16-20261216,images/sanity-image/c2c063fe.png,445.280257,False
-openrouter-decisions,958507ad,1.0,blue,blue,437.110189,typesafe-jev-1.16,True,2,typesafe/jev-1.16,typesafe/jev-1.16-20261216,images/sanity-image/958507ad.png,539.967894,False
+openrouter-decisions,239eed24,1.0,green,green,387.54138,typesafe-jev-1.16,True,0,typesafe/jev-1.16,typesafe/jev-1.16-20261216,images/sanity-image/239eed24.png,528.78632,False
+openrouter-decisions,c2c063fe,1.0,red,red,404.098477,typesafe-jev-1.16,True,1,typesafe/jev-1.16,typesafe/jev-1.16-20261216,images/sanity-image/c2c063fe.png,547.504134,False
+openrouter-decisions,958507ad,1.0,blue,blue,440.913713,typesafe-jev-1.16,True,2,typesafe/jev-1.16,typesafe/jev-1.16-20261216,images/sanity-image/958507ad.png,586.126791,False

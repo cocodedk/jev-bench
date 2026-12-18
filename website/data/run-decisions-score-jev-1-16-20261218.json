@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "benchmark_version": "0.1.0",
-  "started_utc": "2026-12-18T12:01:06.756823+00:00",
+  "started_utc": "2026-12-18T12:08:22.189342+00:00",
   "python": "3.14.4",
   "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
   "config": {
@@ -10,7 +10,7 @@
     "seed": 42,
     "timeout_seconds": 60,
     "max_seconds": 3600,
-    "dataset": "/home/agent/projects/jev-bench/datasets/decisions-score.json",
+    "dataset": "../datasets/decisions-score.json",
     "models": [
       {
         "name": "typesafe-jev-1.16",
@@ -295,7 +295,7 @@
       "expected": "none"
     }
   },
-  "experiment_sha256": "2a03e5661b4c60f1cb1796f730556a52de01f5002364c3d7c3b13c6c2b8cfdcb",
+  "experiment_sha256": "62fdfbacf1bf877ecee86ccb0cff1f91d368aff7cd3129469072c105a81be355",
   "dataset_sha256": "a3166b84fcebedb61069898b2bb167811f6686b3bd9760f22515856bfa404a13",
   "source_sha256": {
     "__init__.py": "835988cd49be2e643d7c158af03c6bd516bcf9aba64bed5e2e7be23e97a6b6f0",
@@ -384,12 +384,12 @@
           "typesafe/jev-1.16-20261216"
         ],
         "missing_model_metadata": 0,
-        "mean_ms": 201.91226282,
-        "median_ms": 195.4121485,
-        "p95_ms": 255.63811489999998,
-        "min_ms": 166.843359,
-        "max_ms": 359.82267,
-        "mean_wall_ms": 317.21226964
+        "mean_ms": 271.64539216,
+        "median_ms": 270.727129,
+        "p95_ms": 367.17437384999994,
+        "min_ms": 183.049237,
+        "max_ms": 403.620631,
+        "mean_wall_ms": 471.5035351
       }
     },
     "paired": []

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "benchmark_version": "0.1.0",
-  "started_utc": "2026-12-18T12:00:26.811736+00:00",
+  "started_utc": "2026-12-18T12:07:35.770954+00:00",
   "python": "3.14.4",
   "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
   "config": {
@@ -10,7 +10,7 @@
     "seed": 42,
     "timeout_seconds": 30,
     "max_seconds": 3600,
-    "dataset": "/home/agent/projects/jev-bench/datasets/sanity-choice.json",
+    "dataset": "../datasets/sanity-choice.json",
     "models": [
       {
         "name": "typesafe-jev-1.16",
@@ -53,7 +53,7 @@
       }
     ]
   },
-  "experiment_sha256": "950a6238f3833f001f6403e39cfd62b1f7ab95632eabfb1acf7e7cd36de79fcc",
+  "experiment_sha256": "101465147232741512fe47dfd9fe8858f74de62a41eb9aba9a4b2ccabc444e78",
   "dataset_sha256": "2bd99f186b8b38b3067569c954de7c696fd317a92739ff52dd0dbbff66d74aa0",
   "source_sha256": {
     "__init__.py": "835988cd49be2e643d7c158af03c6bd516bcf9aba64bed5e2e7be23e97a6b6f0",

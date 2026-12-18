@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "benchmark_version": "0.1.0",
-  "started_utc": "2026-12-18T12:01:22.990016+00:00",
+  "started_utc": "2026-12-18T12:08:46.930237+00:00",
   "python": "3.14.4",
   "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
   "config": {
@@ -10,7 +10,7 @@
     "seed": 42,
     "timeout_seconds": 30,
     "max_seconds": 3600,
-    "dataset": "/home/agent/projects/jev-bench/datasets/decisions-image.json",
+    "dataset": "../datasets/decisions-image.json",
     "models": [
       {
         "name": "typesafe-jev-1.16",
@@ -288,7 +288,7 @@
       }
     ]
   },
-  "experiment_sha256": "7bc291f835e7033d88220f7a6b0b60d1818d4f816a856f9dd65629dfed6caad6",
+  "experiment_sha256": "f231c5c2823ed97065c3572592288c590433d7434dfd775ff74178e287f3dc99",
   "dataset_sha256": "2608b71d4b39ba540ed17184670d2c2602f90cdf62c40818aebf60d17b64bb87",
   "source_sha256": {
     "__init__.py": "835988cd49be2e643d7c158af03c6bd516bcf9aba64bed5e2e7be23e97a6b6f0",

@@ -232,7 +232,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -2052,7 +2052,7 @@
       "subtitle": "5 labels \u00b7 expected answers withheld",
       "dataset": "decisions-score",
       "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
-      "started_utc": "2026-12-18T12:01:06.756823+00:00",
+      "started_utc": "2026-12-18T12:08:22.189342+00:00",
       "rounds": 1,
       "cases": 50,
       "measured_calls": 50,
@@ -2127,9 +2127,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 195.4121485,
-          "mean_ms": 201.91226282,
-          "p95_ms": 255.63811489999998
+          "median_ms": 270.727129,
+          "mean_ms": 271.64539216,
+          "p95_ms": 367.17437384999994
         }
       ],
       "source": null,
@@ -2290,7 +2290,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -3336,7 +3336,7 @@
       "subtitle": "2 labels \u00b7 expected answers withheld",
       "dataset": "decisions-noul",
       "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
-      "started_utc": "2026-12-18T12:00:48.862700+00:00",
+      "started_utc": "2026-12-18T12:08:01.889964+00:00",
       "rounds": 1,
       "cases": 50,
       "measured_calls": 50,
@@ -3397,9 +3397,9 @@
             ]
           },
           "price_per_m": 0.021,
-          "median_ms": 194.4349615,
-          "mean_ms": 204.44759362,
-          "p95_ms": 253.73166699999993
+          "median_ms": 200.9790125,
+          "mean_ms": 217.49436742,
+          "p95_ms": 283.67504805
         }
       ],
       "source": null,
@@ -3740,7 +3740,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -5533,7 +5533,7 @@
       "subtitle": "4 labels \u00b7 expected answers withheld",
       "dataset": "decisions-choice",
       "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
-      "started_utc": "2026-12-18T12:00:31.572254+00:00",
+      "started_utc": "2026-12-18T12:07:41.692048+00:00",
       "rounds": 1,
       "cases": 50,
       "measured_calls": 50,
@@ -5599,9 +5599,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 243.14122700000001,
-          "mean_ms": 254.33174244,
-          "p95_ms": 347.08457204999996
+          "median_ms": 194.6069305,
+          "mean_ms": 198.85422546,
+          "p95_ms": 233.68487405
         }
       ],
       "source": null,
@@ -5699,7 +5699,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -8509,7 +8509,7 @@
       "subtitle": "5 labels \u00b7 expected answers withheld",
       "dataset": "sanity-score",
       "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
-      "started_utc": "2026-12-18T12:00:29.025112+00:00",
+      "started_utc": "2026-12-18T12:07:38.524223+00:00",
       "rounds": 1,
       "cases": 3,
       "measured_calls": 3,
@@ -8584,9 +8584,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 206.702756,
-          "mean_ms": 214.86059133333333,
-          "p95_ms": 230.92701019999998
+          "median_ms": 209.70683,
+          "mean_ms": 229.33772733333333,
+          "p95_ms": 271.6791803
         }
       ],
       "source": null,
@@ -8702,7 +8702,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -10414,7 +10414,7 @@
       "subtitle": "2 labels \u00b7 expected answers withheld",
       "dataset": "sanity-noul",
       "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
-      "started_utc": "2026-12-18T12:00:28.022814+00:00",
+      "started_utc": "2026-12-18T12:07:37.252937+00:00",
       "rounds": 1,
       "cases": 3,
       "measured_calls": 3,
@@ -10462,9 +10462,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 204.856159,
-          "mean_ms": 204.565486,
-          "p95_ms": 220.7860402
+          "median_ms": 208.538631,
+          "mean_ms": 204.632313,
+          "p95_ms": 216.4186458
         }
       ],
       "source": null,
@@ -10742,7 +10742,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -13014,7 +13014,7 @@
       "subtitle": "4 labels \u00b7 expected answers withheld",
       "dataset": "sanity-choice",
       "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
-      "started_utc": "2026-12-18T12:00:26.811736+00:00",
+      "started_utc": "2026-12-18T12:07:35.770954+00:00",
       "rounds": 1,
       "cases": 3,
       "measured_calls": 3,
@@ -13080,9 +13080,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 215.322747,
-          "mean_ms": 268.26766933333334,
-          "p95_ms": 359.63069640000003
+          "median_ms": 233.876262,
+          "mean_ms": 270.591301,
+          "p95_ms": 372.83152079999996
         }
       ],
       "source": null,
@@ -13171,7 +13171,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -14428,8 +14428,8 @@
       "title": "decisions-image \u00b7 Jev 1.16",
       "subtitle": "4 labels \u00b7 screenshots \u00b7 expected answers withheld",
       "dataset": "decisions-image",
-      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
-      "started_utc": "2026-12-18T12:01:22.990016+00:00",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care. Jev 1.16 answered this set four times on 18 December, with medians of 387, 216, 388 and 390 ms; this run is the last of the four.",
+      "started_utc": "2026-12-18T12:08:46.930237+00:00",
       "rounds": 1,
       "cases": 50,
       "measured_calls": 50,
@@ -14495,9 +14495,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 388.211993,
-          "mean_ms": 394.8696548,
-          "p95_ms": 452.1888637
+          "median_ms": 389.82061899999997,
+          "mean_ms": 418.26480358,
+          "p95_ms": 482.80269115
         }
       ],
       "source": null,
@@ -14523,7 +14523,7 @@
       "models": [
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "returned_models": [
             "typesafe/jev-1.14-20261014"
           ],
@@ -16255,7 +16255,7 @@
       "subtitle": "3 labels \u00b7 solid-colour images \u00b7 expected answers withheld",
       "dataset": "sanity-image",
       "notes": "3 solid-colour images, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
-      "started_utc": "2026-12-18T12:00:30.054930+00:00",
+      "started_utc": "2026-12-18T12:07:39.891528+00:00",
       "rounds": 1,
       "cases": 3,
       "measured_calls": 3,
@@ -16312,9 +16312,9 @@
             "mistakes": []
           },
           "price_per_m": 0.021,
-          "median_ms": 350.232307,
-          "mean_ms": 369.04765933333334,
-          "p95_ms": 428.4224008
+          "median_ms": 404.098477,
+          "mean_ms": 410.85119,
+          "p95_ms": 437.2321894
         }
       ],
       "source": null,
@@ -20511,20 +20511,20 @@
           "median_ms": 1513.5609926666668
         },
         {
+          "name": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
+          "price_per_m": 0.042,
+          "correct_labels": 149,
+          "planned": 150,
+          "median_ms": 217.50273916666666
+        },
+        {
           "name": "typesafe-jev-1.16",
           "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
           "price_per_m": 0.021,
           "correct_labels": 149,
           "planned": 150,
-          "median_ms": 210.99611233333334
-        },
-        {
-          "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
-          "price_per_m": 0.042,
-          "correct_labels": 149,
-          "planned": 150,
-          "median_ms": 217.50273916666666
+          "median_ms": 222.10435733333333
         },
         {
           "name": "baseten-elephant-1",
@@ -21033,7 +21033,7 @@
           },
           {
             "name": "typesafe-jev-latest",
-            "label": "typesafe-jev-latest",
+            "label": "typesafe-jev-latest \u00b7 Jev 1.14",
             "outcomes": {
               "score": "passed",
               "noul": "passed",
@@ -21078,7 +21078,7 @@
         },
         {
           "name": "typesafe-jev-latest",
-          "label": "typesafe-jev-latest",
+          "label": "typesafe-jev-latest \u00b7 Jev 1.14",
           "price_per_m": 0.042,
           "correct_labels": 50,
           "planned": 50,
@@ -21138,7 +21138,7 @@
           "price_per_m": 0.021,
           "correct_labels": 50,
           "planned": 50,
-          "median_ms": 388.211993
+          "median_ms": 389.82061899999997
         },
         {
           "name": "morph-reflex",
@@ -21457,7 +21457,7 @@
           },
           {
             "name": "typesafe-jev-latest",
-            "label": "typesafe-jev-latest",
+            "label": "typesafe-jev-latest \u00b7 Jev 1.14",
             "outcomes": {
               "image": "passed"
             }

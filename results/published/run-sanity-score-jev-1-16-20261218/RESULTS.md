@@ -1,12 +1,12 @@
 # Benchmark results
 
-Started: 2026-12-18T12:00:29.025112+00:00
+Started: 2026-12-18T12:07:38.524223+00:00
 
 Complete: True; attempts: 3/3.
 
 | Model | Valid / planned | Median ms | Mean ms | p95 ms | Correct / valid | Accuracy | Macro F1 | Errors | Skipped |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| typesafe-jev-1.16 | 3/3 | 206.7 | 214.9 | 230.9 | 3/3 | 100.0% | 60.0% | 0 | 0 |
+| typesafe-jev-1.16 | 3/3 | 209.7 | 229.3 | 271.7 | 3/3 | 100.0% | 60.0% | 0 | 0 |
 
 Latency includes request preparation, connection/TLS, server processing, transfer, and JSON parsing;
 it excludes worker startup and validation, which are included separately in wall_ms.
