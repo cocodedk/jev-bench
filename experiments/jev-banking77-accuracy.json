@@ -9,7 +9,7 @@
     {
       "name": "openrouter-jev",
       "adapter": "openrouter-decisions",
-      "model": "typesafe/jev-1.13"
+      "model": "typesafe/jev-1.16"
     }
   ]
 }

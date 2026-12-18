@@ -20,6 +20,7 @@ LABELS = {
     "classifier.dev": "classifier.dev · Jev",
     "classifier-jev": "classifier.dev · Jev",
     "classifier-laya": "classifier.dev · Laya",
+    "typesafe-jev-1.16": "typesafe-jev-1.16 · run 18 Dec",
 }
 
 

@@ -40,6 +40,8 @@ def podium(ranked: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def overall(timed: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """A group may hold several runs of one question type; a model is timed once it has a median for every type."""
+    types = len({run["dataset"] for run in timed})
     totals: dict[str, dict[str, Any]] = {}
     for run in timed:
         for model in run["models"]:
@@ -51,7 +53,7 @@ def overall(timed: list[dict[str, Any]]) -> list[dict[str, Any]]:
     models = []
     for total in totals.values():
         medians = total.pop("medians")
-        complete = len(medians) == len(timed) and None not in medians
+        complete = len(medians) == types and None not in medians
         models.append({**total, "median_ms": mean(medians) if complete else None})
     return rank(models)
 
@@ -66,10 +68,11 @@ def sanity_outcome(rows: list[dict[str, Any]]) -> str:
 
 
 def sanity(runs: list[dict[str, Any]], samples: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
-    types = [run["dataset"].removeprefix(SANITY_PREFIX) for run in runs]
+    types = list(dict.fromkeys(run["dataset"].removeprefix(SANITY_PREFIX) for run in runs))
     labels = {model["name"]: model["label"] for run in runs for model in run["models"]}
     outcomes: dict[str, dict[str, str]] = {name: {} for name in sorted(labels)}
-    for run, kind in zip(runs, types):
+    for run in runs:
+        kind = run["dataset"].removeprefix(SANITY_PREFIX)
         for name in labels:
             rows = [row for row in samples[run["id"]] if row["model_name"] == name and not row.get("warmup")]
             if rows:
@@ -85,6 +88,6 @@ def groups(runs: list[dict[str, Any]], samples: dict[str, list[dict[str, Any]]],
         members = [run for run in runs if run.get("group") == group]
         timed = [run for run in members if run.get("stage") == TIMED]
         ranked = overall(timed)
-        built.append({"id": group, "title": titles.get(group, group), "question_types": [run["dataset"] for run in timed], "models": ranked,
+        built.append({"id": group, "title": titles.get(group, group), "question_types": list(dict.fromkeys(run["dataset"] for run in timed)), "models": ranked,
             **podium(ranked), "sanity": sanity([run for run in members if run.get("stage") == SANITY], samples)})
     return built

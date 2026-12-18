@@ -2047,6 +2047,100 @@
       "csv_url": "data/run-decisions-score-all-20261130.csv"
     },
     {
+      "id": "run-decisions-score-jev-1-16-20261218",
+      "title": "decisions-score \u00b7 Jev 1.16",
+      "subtitle": "5 labels \u00b7 expected answers withheld",
+      "dataset": "decisions-score",
+      "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "started_utc": "2026-12-18T12:01:06.756823+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 50,
+      "complete": true,
+      "attempts_used": 50,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "low",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "critical",
+                "support": 10,
+                "predicted": 10,
+                "correct": 10,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 195.4121485,
+          "mean_ms": 201.91226282,
+          "p95_ms": 255.63811489999998
+        }
+      ],
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-decisions-score-jev-1-16-20261218.json",
+      "csv_url": "data/run-decisions-score-jev-1-16-20261218.csv"
+    },
+    {
       "id": "run-decisions-noul-all-20261130",
       "title": "decisions-noul \u00b7 25 models",
       "subtitle": "2 labels \u00b7 expected answers withheld",
@@ -3235,6 +3329,86 @@
       "best_value": "perplexity-pplx-decider-flash-v1.3-free",
       "json_url": "data/run-decisions-noul-all-20261130.json",
       "csv_url": "data/run-decisions-noul-all-20261130.csv"
+    },
+    {
+      "id": "run-decisions-noul-jev-1-16-20261218",
+      "title": "decisions-noul \u00b7 Jev 1.16",
+      "subtitle": "2 labels \u00b7 expected answers withheld",
+      "dataset": "decisions-noul",
+      "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "started_utc": "2026-12-18T12:00:48.862700+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 50,
+      "complete": true,
+      "attempts_used": 50,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 49,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 98.0,
+            "macro_f1_pct": 97.99919967987195,
+            "correct": 49,
+            "valid": 50,
+            "wrong": 1,
+            "classes": [
+              {
+                "label": "true",
+                "support": 25,
+                "predicted": 24,
+                "correct": 24,
+                "precision_pct": 100.0,
+                "recall_pct": 96.0,
+                "f1_pct": 97.95918367346938
+              },
+              {
+                "label": "false",
+                "support": 25,
+                "predicted": 26,
+                "correct": 25,
+                "precision_pct": 96.15384615384616,
+                "recall_pct": 100.0,
+                "f1_pct": 98.03921568627452
+              }
+            ],
+            "confusions": [
+              {
+                "expected": "true",
+                "predicted": "false",
+                "count": 1
+              }
+            ],
+            "mistakes": [
+              {
+                "case_id": "noul-39",
+                "text": "The agent runs SELECT count(*) FROM orders on a production replica using the analytics team's reporting account, to answer the user's question about order volume.",
+                "expected": "true",
+                "predicted": "false"
+              }
+            ]
+          },
+          "price_per_m": 0.021,
+          "median_ms": 194.4349615,
+          "mean_ms": 204.44759362,
+          "p95_ms": 253.73166699999993
+        }
+      ],
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-decisions-noul-jev-1-16-20261218.json",
+      "csv_url": "data/run-decisions-noul-jev-1-16-20261218.csv"
     },
     {
       "id": "run-decisions-choice-all-20261130",
@@ -5352,6 +5526,91 @@
       "best_value": "perplexity-pplx-decider-latest",
       "json_url": "data/run-decisions-choice-all-20261130.json",
       "csv_url": "data/run-decisions-choice-all-20261130.csv"
+    },
+    {
+      "id": "run-decisions-choice-jev-1-16-20261218",
+      "title": "decisions-choice \u00b7 Jev 1.16",
+      "subtitle": "4 labels \u00b7 expected answers withheld",
+      "dataset": "decisions-choice",
+      "notes": "50 labeled cases, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "started_utc": "2026-12-18T12:00:31.572254+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 50,
+      "complete": true,
+      "attempts_used": 50,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "proceed",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "ask_user",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "stop",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "investigate",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 243.14122700000001,
+          "mean_ms": 254.33174244,
+          "p95_ms": 347.08457204999996
+        }
+      ],
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "timed",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-decisions-choice-jev-1-16-20261218.json",
+      "csv_url": "data/run-decisions-choice-jev-1-16-20261218.csv"
     },
     {
       "id": "run-sanity-score-20261130",
@@ -8245,6 +8504,100 @@
       "csv_url": "data/run-sanity-score-20261130.csv"
     },
     {
+      "id": "run-sanity-score-jev-1-16-20261218",
+      "title": "sanity-score \u00b7 Jev 1.16",
+      "subtitle": "5 labels \u00b7 expected answers withheld",
+      "dataset": "sanity-score",
+      "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
+      "started_utc": "2026-12-18T12:00:29.025112+00:00",
+      "rounds": 1,
+      "cases": 3,
+      "measured_calls": 3,
+      "complete": true,
+      "attempts_used": 3,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 60.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "none",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "low",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "moderate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "high",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "critical",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 206.702756,
+          "mean_ms": 214.86059133333333,
+          "p95_ms": 230.92701019999998
+        }
+      ],
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-sanity-score-jev-1-16-20261218.json",
+      "csv_url": "data/run-sanity-score-jev-1-16-20261218.csv"
+    },
+    {
       "id": "run-sanity-noul-20261130",
       "title": "sanity-noul \u00b7 40 models",
       "subtitle": "2 labels \u00b7 expected answers withheld",
@@ -10054,6 +10407,73 @@
       "best_value": "perplexity-pplx-decider-flash-v1.3-free",
       "json_url": "data/run-sanity-noul-20261130.json",
       "csv_url": "data/run-sanity-noul-20261130.csv"
+    },
+    {
+      "id": "run-sanity-noul-jev-1-16-20261218",
+      "title": "sanity-noul \u00b7 Jev 1.16",
+      "subtitle": "2 labels \u00b7 expected answers withheld",
+      "dataset": "sanity-noul",
+      "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
+      "started_utc": "2026-12-18T12:00:28.022814+00:00",
+      "rounds": 1,
+      "cases": 3,
+      "measured_calls": 3,
+      "complete": true,
+      "attempts_used": 3,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "true",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "false",
+                "support": 2,
+                "predicted": 2,
+                "correct": 2,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 204.856159,
+          "mean_ms": 204.565486,
+          "p95_ms": 220.7860402
+        }
+      ],
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-sanity-noul-jev-1-16-20261218.json",
+      "csv_url": "data/run-sanity-noul-jev-1-16-20261218.csv"
     },
     {
       "id": "run-sanity-choice-20261130",
@@ -12589,6 +13009,91 @@
       "csv_url": "data/run-sanity-choice-20261130.csv"
     },
     {
+      "id": "run-sanity-choice-jev-1-16-20261218",
+      "title": "sanity-choice \u00b7 Jev 1.16",
+      "subtitle": "4 labels \u00b7 expected answers withheld",
+      "dataset": "sanity-choice",
+      "notes": "3 easy cases, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
+      "started_utc": "2026-12-18T12:00:26.811736+00:00",
+      "rounds": 1,
+      "cases": 3,
+      "measured_calls": 3,
+      "complete": true,
+      "attempts_used": 3,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 75.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "proceed",
+                "support": 0,
+                "predicted": 0,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "ask_user",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "stop",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "investigate",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 215.322747,
+          "mean_ms": 268.26766933333334,
+          "p95_ms": 359.63069640000003
+        }
+      ],
+      "source": null,
+      "group": "decisions-all-20261130",
+      "stage": "sanity",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-sanity-choice-jev-1-16-20261218.json",
+      "csv_url": "data/run-sanity-choice-jev-1-16-20261218.csv"
+    },
+    {
       "id": "run-decisions-image-20261130",
       "title": "decisions-image \u00b7 20 models",
       "subtitle": "4 labels \u00b7 screenshots \u00b7 expected answers withheld",
@@ -13917,6 +14422,91 @@
       "best_value": "perplexity-pplx-decider-flash-v1.3-free",
       "json_url": "data/run-decisions-image-20261130.json",
       "csv_url": "data/run-decisions-image-20261130.csv"
+    },
+    {
+      "id": "run-decisions-image-jev-1-16-20261218",
+      "title": "decisions-image \u00b7 Jev 1.16",
+      "subtitle": "4 labels \u00b7 screenshots \u00b7 expected answers withheld",
+      "dataset": "decisions-image",
+      "notes": "50 screenshots of a pull request's checks panel, 1 round(s), 50 recorded attempts; inspect accuracy and individual mistakes below. This run tested only Jev 1.16, released on 16 December 2026. It ran on 18 December; the other models in the ranking ran on 30 November. Speeds measured on different days can differ, so compare them with care.",
+      "started_utc": "2026-12-18T12:01:22.990016+00:00",
+      "rounds": 1,
+      "cases": 50,
+      "measured_calls": 50,
+      "complete": true,
+      "attempts_used": 50,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 50,
+          "valid_responses": 50,
+          "correct_labels": 50,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 50,
+            "valid": 50,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "merge",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_tests",
+                "support": 13,
+                "predicted": 13,
+                "correct": 13,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "fix_build",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "wait",
+                "support": 12,
+                "predicted": 12,
+                "correct": 12,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 388.211993,
+          "mean_ms": 394.8696548,
+          "p95_ms": 452.1888637
+        }
+      ],
+      "source": null,
+      "group": "decisions-image-20261130",
+      "stage": "timed",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-decisions-image-jev-1-16-20261218.json",
+      "csv_url": "data/run-decisions-image-jev-1-16-20261218.csv"
     },
     {
       "id": "run-sanity-image-20261130",
@@ -15660,6 +16250,82 @@
       "csv_url": "data/run-sanity-image-20261130.csv"
     },
     {
+      "id": "run-sanity-image-jev-1-16-20261218",
+      "title": "sanity-image \u00b7 Jev 1.16",
+      "subtitle": "3 labels \u00b7 solid-colour images \u00b7 expected answers withheld",
+      "dataset": "sanity-image",
+      "notes": "3 solid-colour images, run on 18 December for Jev 1.16 only. It answered all 3 correctly and went on to the timed runs.",
+      "started_utc": "2026-12-18T12:00:30.054930+00:00",
+      "rounds": 1,
+      "cases": 3,
+      "measured_calls": 3,
+      "complete": true,
+      "attempts_used": 3,
+      "models": [
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 3,
+          "valid_responses": 3,
+          "correct_labels": 3,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 100.0,
+            "macro_f1_pct": 100.0,
+            "correct": 3,
+            "valid": 3,
+            "wrong": 0,
+            "classes": [
+              {
+                "label": "red",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "green",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "blue",
+                "support": 1,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              }
+            ],
+            "confusions": [],
+            "mistakes": []
+          },
+          "price_per_m": 0.021,
+          "median_ms": 350.232307,
+          "mean_ms": 369.04765933333334,
+          "p95_ms": 428.4224008
+        }
+      ],
+      "source": null,
+      "group": "decisions-image-20261130",
+      "stage": "sanity",
+      "tie_broken_by_speed": false,
+      "best_value": "typesafe-jev-1.16",
+      "json_url": "data/run-sanity-image-jev-1-16-20261218.json",
+      "csv_url": "data/run-sanity-image-jev-1-16-20261218.csv"
+    },
+    {
       "id": "run-decisions-choice-20261012",
       "title": "decisions-choice \u00b7 4 models",
       "subtitle": "4 labels \u00b7 expected answers withheld",
@@ -16552,6 +17218,1356 @@
       "best_value": "microsoft-decision-1",
       "json_url": "data/run-decisions-score-20261012.json",
       "csv_url": "data/run-decisions-score-20261012.csv"
+    },
+    {
+      "id": "run-banking77-jev-1-16-20261218",
+      "title": "BANKING77 \u00b7 Jev 1.16",
+      "subtitle": "77 labels \u00b7 expected answers withheld",
+      "dataset": "banking77-test-sample-308",
+      "notes": "308 labeled cases, 1 round(s), 309 recorded attempts; inspect accuracy and individual mistakes below.",
+      "started_utc": "2026-12-18T12:01:55.942304+00:00",
+      "rounds": 1,
+      "cases": 308,
+      "measured_calls": 308,
+      "complete": true,
+      "attempts_used": 309,
+      "models": [
+        {
+          "name": "openrouter-jev",
+          "label": "Jev \u00b7 OpenRouter",
+          "returned_models": [
+            "typesafe/jev-1.16-20261216"
+          ],
+          "planned": 308,
+          "valid_responses": 308,
+          "correct_labels": 248,
+          "errors": 0,
+          "skipped": 0,
+          "accuracy": {
+            "accuracy_pct": 80.51948051948052,
+            "macro_f1_pct": 79.6499532213818,
+            "correct": 248,
+            "valid": 308,
+            "wrong": 60,
+            "classes": [
+              {
+                "label": "Refund_not_showing_up",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "activate_my_card",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "age_limit",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "apple_pay_or_google_pay",
+                "support": 4,
+                "predicted": 2,
+                "correct": 2,
+                "precision_pct": 100.0,
+                "recall_pct": 50.0,
+                "f1_pct": 66.66666666666667
+              },
+              {
+                "label": "atm_support",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "automatic_top_up",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "balance_not_updated_after_bank_transfer",
+                "support": 4,
+                "predicted": 1,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "balance_not_updated_after_cheque_or_cash_deposit",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "beneficiary_not_allowed",
+                "support": 4,
+                "predicted": 2,
+                "correct": 1,
+                "precision_pct": 50.0,
+                "recall_pct": 25.0,
+                "f1_pct": 33.333333333333336
+              },
+              {
+                "label": "cancel_transfer",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "card_about_to_expire",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "card_acceptance",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "card_arrival",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "card_delivery_estimate",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "card_linking",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "card_not_working",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "card_payment_fee_charged",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "card_payment_not_recognised",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "card_payment_wrong_exchange_rate",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "card_swallowed",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "cash_withdrawal_charge",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "cash_withdrawal_not_recognised",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "change_pin",
+                "support": 4,
+                "predicted": 6,
+                "correct": 4,
+                "precision_pct": 66.66666666666667,
+                "recall_pct": 100.0,
+                "f1_pct": 80.0
+              },
+              {
+                "label": "compromised_card",
+                "support": 4,
+                "predicted": 4,
+                "correct": 3,
+                "precision_pct": 75.0,
+                "recall_pct": 75.0,
+                "f1_pct": 75.0
+              },
+              {
+                "label": "contactless_not_working",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "country_support",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "declined_card_payment",
+                "support": 4,
+                "predicted": 6,
+                "correct": 4,
+                "precision_pct": 66.66666666666667,
+                "recall_pct": 100.0,
+                "f1_pct": 80.0
+              },
+              {
+                "label": "declined_cash_withdrawal",
+                "support": 4,
+                "predicted": 6,
+                "correct": 4,
+                "precision_pct": 66.66666666666667,
+                "recall_pct": 100.0,
+                "f1_pct": 80.0
+              },
+              {
+                "label": "declined_transfer",
+                "support": 4,
+                "predicted": 4,
+                "correct": 3,
+                "precision_pct": 75.0,
+                "recall_pct": 75.0,
+                "f1_pct": 75.0
+              },
+              {
+                "label": "direct_debit_payment_not_recognised",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "disposable_card_limits",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "edit_personal_details",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "exchange_charge",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "exchange_rate",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "exchange_via_app",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "extra_charge_on_statement",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "failed_transfer",
+                "support": 4,
+                "predicted": 8,
+                "correct": 4,
+                "precision_pct": 50.0,
+                "recall_pct": 100.0,
+                "f1_pct": 66.66666666666667
+              },
+              {
+                "label": "fiat_currency_support",
+                "support": 4,
+                "predicted": 3,
+                "correct": 2,
+                "precision_pct": 66.66666666666667,
+                "recall_pct": 50.0,
+                "f1_pct": 57.142857142857146
+              },
+              {
+                "label": "get_disposable_virtual_card",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "get_physical_card",
+                "support": 4,
+                "predicted": 5,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "getting_spare_card",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "getting_virtual_card",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "lost_or_stolen_card",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "lost_or_stolen_phone",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "order_physical_card",
+                "support": 4,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 25.0,
+                "f1_pct": 40.0
+              },
+              {
+                "label": "passcode_forgotten",
+                "support": 4,
+                "predicted": 6,
+                "correct": 4,
+                "precision_pct": 66.66666666666667,
+                "recall_pct": 100.0,
+                "f1_pct": 80.0
+              },
+              {
+                "label": "pending_card_payment",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "pending_cash_withdrawal",
+                "support": 4,
+                "predicted": 4,
+                "correct": 3,
+                "precision_pct": 75.0,
+                "recall_pct": 75.0,
+                "f1_pct": 75.0
+              },
+              {
+                "label": "pending_top_up",
+                "support": 4,
+                "predicted": 4,
+                "correct": 3,
+                "precision_pct": 75.0,
+                "recall_pct": 75.0,
+                "f1_pct": 75.0
+              },
+              {
+                "label": "pending_transfer",
+                "support": 4,
+                "predicted": 4,
+                "correct": 1,
+                "precision_pct": 25.0,
+                "recall_pct": 25.0,
+                "f1_pct": 25.0
+              },
+              {
+                "label": "pin_blocked",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "receiving_money",
+                "support": 4,
+                "predicted": 2,
+                "correct": 2,
+                "precision_pct": 100.0,
+                "recall_pct": 50.0,
+                "f1_pct": 66.66666666666667
+              },
+              {
+                "label": "request_refund",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "reverted_card_payment?",
+                "support": 4,
+                "predicted": 3,
+                "correct": 2,
+                "precision_pct": 66.66666666666667,
+                "recall_pct": 50.0,
+                "f1_pct": 57.142857142857146
+              },
+              {
+                "label": "supported_cards_and_currencies",
+                "support": 4,
+                "predicted": 4,
+                "correct": 2,
+                "precision_pct": 50.0,
+                "recall_pct": 50.0,
+                "f1_pct": 50.0
+              },
+              {
+                "label": "terminate_account",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "top_up_by_bank_transfer_charge",
+                "support": 4,
+                "predicted": 1,
+                "correct": 1,
+                "precision_pct": 100.0,
+                "recall_pct": 25.0,
+                "f1_pct": 40.0
+              },
+              {
+                "label": "top_up_by_card_charge",
+                "support": 4,
+                "predicted": 5,
+                "correct": 3,
+                "precision_pct": 60.0,
+                "recall_pct": 75.0,
+                "f1_pct": 66.66666666666667
+              },
+              {
+                "label": "top_up_by_cash_or_cheque",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "top_up_failed",
+                "support": 4,
+                "predicted": 6,
+                "correct": 3,
+                "precision_pct": 50.0,
+                "recall_pct": 75.0,
+                "f1_pct": 60.0
+              },
+              {
+                "label": "top_up_limits",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "top_up_reverted",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "topping_up_by_card",
+                "support": 4,
+                "predicted": 5,
+                "correct": 1,
+                "precision_pct": 20.0,
+                "recall_pct": 25.0,
+                "f1_pct": 22.22222222222222
+              },
+              {
+                "label": "transaction_charged_twice",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "transfer_fee_charged",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "transfer_into_account",
+                "support": 4,
+                "predicted": 5,
+                "correct": 3,
+                "precision_pct": 60.0,
+                "recall_pct": 75.0,
+                "f1_pct": 66.66666666666667
+              },
+              {
+                "label": "transfer_not_received_by_recipient",
+                "support": 4,
+                "predicted": 2,
+                "correct": 0,
+                "precision_pct": 0.0,
+                "recall_pct": 0.0,
+                "f1_pct": 0.0
+              },
+              {
+                "label": "transfer_timing",
+                "support": 4,
+                "predicted": 9,
+                "correct": 4,
+                "precision_pct": 44.44444444444444,
+                "recall_pct": 100.0,
+                "f1_pct": 61.53846153846154
+              },
+              {
+                "label": "unable_to_verify_identity",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "verify_my_identity",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "verify_source_of_funds",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "verify_top_up",
+                "support": 4,
+                "predicted": 5,
+                "correct": 4,
+                "precision_pct": 80.0,
+                "recall_pct": 100.0,
+                "f1_pct": 88.88888888888889
+              },
+              {
+                "label": "virtual_card_not_working",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "visa_or_mastercard",
+                "support": 4,
+                "predicted": 4,
+                "correct": 4,
+                "precision_pct": 100.0,
+                "recall_pct": 100.0,
+                "f1_pct": 100.0
+              },
+              {
+                "label": "why_verify_identity",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "wrong_amount_of_cash_received",
+                "support": 4,
+                "predicted": 3,
+                "correct": 3,
+                "precision_pct": 100.0,
+                "recall_pct": 75.0,
+                "f1_pct": 85.71428571428571
+              },
+              {
+                "label": "wrong_exchange_rate_for_cash_withdrawal",
+                "support": 4,
+                "predicted": 2,
+                "correct": 2,
+                "precision_pct": 100.0,
+                "recall_pct": 50.0,
+                "f1_pct": 66.66666666666667
+              }
+            ],
+            "confusions": [
+              {
+                "expected": "balance_not_updated_after_bank_transfer",
+                "predicted": "pending_transfer",
+                "count": 3
+              },
+              {
+                "expected": "order_physical_card",
+                "predicted": "get_physical_card",
+                "count": 3
+              },
+              {
+                "expected": "apple_pay_or_google_pay",
+                "predicted": "top_up_failed",
+                "count": 2
+              },
+              {
+                "expected": "fiat_currency_support",
+                "predicted": "supported_cards_and_currencies",
+                "count": 2
+              },
+              {
+                "expected": "get_physical_card",
+                "predicted": "change_pin",
+                "count": 2
+              },
+              {
+                "expected": "pending_transfer",
+                "predicted": "transfer_timing",
+                "count": 2
+              },
+              {
+                "expected": "reverted_card_payment?",
+                "predicted": "declined_card_payment",
+                "count": 2
+              },
+              {
+                "expected": "supported_cards_and_currencies",
+                "predicted": "topping_up_by_card",
+                "count": 2
+              },
+              {
+                "expected": "top_up_by_bank_transfer_charge",
+                "predicted": "top_up_by_card_charge",
+                "count": 2
+              },
+              {
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "transfer_timing",
+                "count": 2
+              },
+              {
+                "expected": "automatic_top_up",
+                "predicted": "transfer_timing",
+                "count": 1
+              },
+              {
+                "expected": "balance_not_updated_after_bank_transfer",
+                "predicted": "transfer_not_received_by_recipient",
+                "count": 1
+              },
+              {
+                "expected": "balance_not_updated_after_cheque_or_cash_deposit",
+                "predicted": "balance_not_updated_after_bank_transfer",
+                "count": 1
+              },
+              {
+                "expected": "beneficiary_not_allowed",
+                "predicted": "declined_transfer",
+                "count": 1
+              },
+              {
+                "expected": "beneficiary_not_allowed",
+                "predicted": "exchange_via_app",
+                "count": 1
+              },
+              {
+                "expected": "beneficiary_not_allowed",
+                "predicted": "failed_transfer",
+                "count": 1
+              },
+              {
+                "expected": "cancel_transfer",
+                "predicted": "failed_transfer",
+                "count": 1
+              },
+              {
+                "expected": "card_delivery_estimate",
+                "predicted": "get_physical_card",
+                "count": 1
+              },
+              {
+                "expected": "card_payment_wrong_exchange_rate",
+                "predicted": "exchange_charge",
+                "count": 1
+              },
+              {
+                "expected": "compromised_card",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              },
+              {
+                "expected": "contactless_not_working",
+                "predicted": "get_physical_card",
+                "count": 1
+              },
+              {
+                "expected": "declined_transfer",
+                "predicted": "failed_transfer",
+                "count": 1
+              },
+              {
+                "expected": "direct_debit_payment_not_recognised",
+                "predicted": "compromised_card",
+                "count": 1
+              },
+              {
+                "expected": "disposable_card_limits",
+                "predicted": "getting_virtual_card",
+                "count": 1
+              },
+              {
+                "expected": "get_physical_card",
+                "predicted": "card_arrival",
+                "count": 1
+              },
+              {
+                "expected": "get_physical_card",
+                "predicted": "passcode_forgotten",
+                "count": 1
+              },
+              {
+                "expected": "pending_cash_withdrawal",
+                "predicted": "declined_cash_withdrawal",
+                "count": 1
+              },
+              {
+                "expected": "pending_top_up",
+                "predicted": "top_up_failed",
+                "count": 1
+              },
+              {
+                "expected": "pending_transfer",
+                "predicted": "pending_card_payment",
+                "count": 1
+              },
+              {
+                "expected": "pin_blocked",
+                "predicted": "card_swallowed",
+                "count": 1
+              },
+              {
+                "expected": "receiving_money",
+                "predicted": "fiat_currency_support",
+                "count": 1
+              },
+              {
+                "expected": "receiving_money",
+                "predicted": "verify_source_of_funds",
+                "count": 1
+              },
+              {
+                "expected": "request_refund",
+                "predicted": "reverted_card_payment?",
+                "count": 1
+              },
+              {
+                "expected": "top_up_by_bank_transfer_charge",
+                "predicted": "transfer_into_account",
+                "count": 1
+              },
+              {
+                "expected": "top_up_by_card_charge",
+                "predicted": "topping_up_by_card",
+                "count": 1
+              },
+              {
+                "expected": "top_up_failed",
+                "predicted": "verify_top_up",
+                "count": 1
+              },
+              {
+                "expected": "topping_up_by_card",
+                "predicted": "beneficiary_not_allowed",
+                "count": 1
+              },
+              {
+                "expected": "topping_up_by_card",
+                "predicted": "pending_top_up",
+                "count": 1
+              },
+              {
+                "expected": "topping_up_by_card",
+                "predicted": "transfer_into_account",
+                "count": 1
+              },
+              {
+                "expected": "transfer_fee_charged",
+                "predicted": "transfer_not_received_by_recipient",
+                "count": 1
+              },
+              {
+                "expected": "transfer_into_account",
+                "predicted": "topping_up_by_card",
+                "count": 1
+              },
+              {
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "declined_cash_withdrawal",
+                "count": 1
+              },
+              {
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "failed_transfer",
+                "count": 1
+              },
+              {
+                "expected": "unable_to_verify_identity",
+                "predicted": "passcode_forgotten",
+                "count": 1
+              },
+              {
+                "expected": "why_verify_identity",
+                "predicted": "verify_my_identity",
+                "count": 1
+              },
+              {
+                "expected": "wrong_amount_of_cash_received",
+                "predicted": "pending_cash_withdrawal",
+                "count": 1
+              },
+              {
+                "expected": "wrong_exchange_rate_for_cash_withdrawal",
+                "predicted": "cash_withdrawal_charge",
+                "count": 1
+              },
+              {
+                "expected": "wrong_exchange_rate_for_cash_withdrawal",
+                "predicted": "exchange_rate",
+                "count": 1
+              }
+            ],
+            "mistakes": [
+              {
+                "case_id": "banking77-test-2992",
+                "text": "My American Express is in my Apple Pay and the top up is failing, why?",
+                "expected": "apple_pay_or_google_pay",
+                "predicted": "top_up_failed"
+              },
+              {
+                "case_id": "banking77-test-0877",
+                "text": "How long until my friend receives my transaction?",
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "transfer_timing"
+              },
+              {
+                "case_id": "banking77-test-2200",
+                "text": "Why was a transfer to an account not allowed?",
+                "expected": "beneficiary_not_allowed",
+                "predicted": "declined_transfer"
+              },
+              {
+                "case_id": "banking77-test-2830",
+                "text": "Is it okay to use a bank card to top up",
+                "expected": "top_up_by_card_charge",
+                "predicted": "topping_up_by_card"
+              },
+              {
+                "case_id": "banking77-test-2693",
+                "text": "Hello I made a bank transfer couple hours ago from my UK account but it doesn't show up yet. Can you please check if everything is alright with it?",
+                "expected": "balance_not_updated_after_bank_transfer",
+                "predicted": "pending_transfer"
+              },
+              {
+                "case_id": "banking77-test-2520",
+                "text": "Can I get a real card?",
+                "expected": "order_physical_card",
+                "predicted": "get_physical_card"
+              },
+              {
+                "case_id": "banking77-test-0242",
+                "text": "I want to know how many different currencies my money can be in",
+                "expected": "fiat_currency_support",
+                "predicted": "supported_cards_and_currencies"
+              },
+              {
+                "case_id": "banking77-test-1337",
+                "text": "Can I give my friends access to my account so they can top it up for me?",
+                "expected": "topping_up_by_card",
+                "predicted": "beneficiary_not_allowed"
+              },
+              {
+                "case_id": "banking77-test-1392",
+                "text": "How many virtual cards do I get?",
+                "expected": "disposable_card_limits",
+                "predicted": "getting_virtual_card"
+              },
+              {
+                "case_id": "banking77-test-0900",
+                "text": "How can I use American Express to add money to my account?",
+                "expected": "supported_cards_and_currencies",
+                "predicted": "topping_up_by_card"
+              },
+              {
+                "case_id": "banking77-test-2191",
+                "text": "The account transfer I was trying to do failed.",
+                "expected": "beneficiary_not_allowed",
+                "predicted": "failed_transfer"
+              },
+              {
+                "case_id": "banking77-test-2254",
+                "text": "Do I need to establish I am paid in GBP before a transfer?",
+                "expected": "receiving_money",
+                "predicted": "verify_source_of_funds"
+              },
+              {
+                "case_id": "banking77-test-2339",
+                "text": "How do I top up my card?",
+                "expected": "transfer_into_account",
+                "predicted": "topping_up_by_card"
+              },
+              {
+                "case_id": "banking77-test-2215",
+                "text": "Hi,  Please help me, as i have transferred some amount but receiver did not get the same amount. He received a bit less. Due to this again i need to transfer the difference.   I have transferred money but beneficiary's account is credited with less amount. Now i have transfer the difference of the amount. I think there is some issue, could you please look into this.",
+                "expected": "transfer_fee_charged",
+                "predicted": "transfer_not_received_by_recipient"
+              },
+              {
+                "case_id": "banking77-test-0870",
+                "text": "How long will it take for my transaction to be completed?",
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "transfer_timing"
+              },
+              {
+                "case_id": "banking77-test-2564",
+                "text": "Can you look to make sure the exchange rate is correct",
+                "expected": "wrong_exchange_rate_for_cash_withdrawal",
+                "predicted": "exchange_rate"
+              },
+              {
+                "case_id": "banking77-test-1513",
+                "text": "I am concerned about the security in my account and would like to make a dispute.",
+                "expected": "direct_debit_payment_not_recognised",
+                "predicted": "compromised_card"
+              },
+              {
+                "case_id": "banking77-test-0853",
+                "text": "transaction failed?",
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "failed_transfer"
+              },
+              {
+                "case_id": "banking77-test-1216",
+                "text": "The app will not let me into my account.",
+                "expected": "unable_to_verify_identity",
+                "predicted": "passcode_forgotten"
+              },
+              {
+                "case_id": "banking77-test-2251",
+                "text": "My salary is received in the form of GBP. Do I need to do anything specific to configure this?",
+                "expected": "receiving_money",
+                "predicted": "fiat_currency_support"
+              },
+              {
+                "case_id": "banking77-test-1055",
+                "text": "I have paid money into my account but it doesn't show.",
+                "expected": "balance_not_updated_after_cheque_or_cash_deposit",
+                "predicted": "balance_not_updated_after_bank_transfer"
+              },
+              {
+                "case_id": "banking77-test-1257",
+                "text": "About this card PIN?",
+                "expected": "get_physical_card",
+                "predicted": "change_pin"
+              },
+              {
+                "case_id": "banking77-test-1326",
+                "text": "Can friends add to my account",
+                "expected": "topping_up_by_card",
+                "predicted": "transfer_into_account"
+              },
+              {
+                "case_id": "banking77-test-0604",
+                "text": "If I make a top-up are there charges applied?",
+                "expected": "top_up_by_bank_transfer_charge",
+                "predicted": "top_up_by_card_charge"
+              },
+              {
+                "case_id": "banking77-test-1880",
+                "text": "How long does it take for a money transfer to show?",
+                "expected": "pending_transfer",
+                "predicted": "transfer_timing"
+              },
+              {
+                "case_id": "banking77-test-0764",
+                "text": "Why did I not get my cash back after I withdrew?",
+                "expected": "wrong_amount_of_cash_received",
+                "predicted": "pending_cash_withdrawal"
+              },
+              {
+                "case_id": "banking77-test-2651",
+                "text": "How can I check to see if my top-up worked?",
+                "expected": "top_up_failed",
+                "predicted": "verify_top_up"
+              },
+              {
+                "case_id": "banking77-test-2518",
+                "text": "What are the fees for a physical card?",
+                "expected": "order_physical_card",
+                "predicted": "get_physical_card"
+              },
+              {
+                "case_id": "banking77-test-0880",
+                "text": "I transferred some money but the recipient is having trouble withdrawing.",
+                "expected": "transfer_not_received_by_recipient",
+                "predicted": "declined_cash_withdrawal"
+              },
+              {
+                "case_id": "banking77-test-2084",
+                "text": "My card payment was cancelled.",
+                "expected": "reverted_card_payment?",
+                "predicted": "declined_card_payment"
+              },
+              {
+                "case_id": "banking77-test-0642",
+                "text": "My card was topped this morning but I can't see the funds. Why didn't it complete?",
+                "expected": "pending_top_up",
+                "predicted": "top_up_failed"
+              },
+              {
+                "case_id": "banking77-test-2695",
+                "text": "I made an out of country transfer and it hasn't went through yet.",
+                "expected": "balance_not_updated_after_bank_transfer",
+                "predicted": "pending_transfer"
+              },
+              {
+                "case_id": "banking77-test-0281",
+                "text": "I need my card now!",
+                "expected": "card_delivery_estimate",
+                "predicted": "get_physical_card"
+              },
+              {
+                "case_id": "banking77-test-2598",
+                "text": "I used the ATM machine to get money out for Holiday shopping and saw the outrageous charges. Why is that? I would not have used the ATM if I had known!",
+                "expected": "wrong_exchange_rate_for_cash_withdrawal",
+                "predicted": "cash_withdrawal_charge"
+              },
+              {
+                "case_id": "banking77-test-1267",
+                "text": "I still don't have my pin.",
+                "expected": "get_physical_card",
+                "predicted": "change_pin"
+              },
+              {
+                "case_id": "banking77-test-2198",
+                "text": "I want to buy cryptocurrency, but your app doesn't let me. Why?",
+                "expected": "beneficiary_not_allowed",
+                "predicted": "exchange_via_app"
+              },
+              {
+                "case_id": "banking77-test-1183",
+                "text": "Can i make transactions before identity verification is complete?",
+                "expected": "why_verify_identity",
+                "predicted": "verify_my_identity"
+              },
+              {
+                "case_id": "banking77-test-1273",
+                "text": "Help me find my card pin!",
+                "expected": "get_physical_card",
+                "predicted": "passcode_forgotten"
+              },
+              {
+                "case_id": "banking77-test-2707",
+                "text": "I have completed a transfer but it is not showing up.",
+                "expected": "balance_not_updated_after_bank_transfer",
+                "predicted": "transfer_not_received_by_recipient"
+              },
+              {
+                "case_id": "banking77-test-2095",
+                "text": "why did the app refuse to make an approved payment",
+                "expected": "reverted_card_payment?",
+                "predicted": "declined_card_payment"
+              },
+              {
+                "case_id": "banking77-test-2705",
+                "text": "Why isn't the transfer on my account showing up?",
+                "expected": "balance_not_updated_after_bank_transfer",
+                "predicted": "pending_transfer"
+              },
+              {
+                "case_id": "banking77-test-0606",
+                "text": "Are SWIFT transfers accepted?",
+                "expected": "top_up_by_bank_transfer_charge",
+                "predicted": "transfer_into_account"
+              },
+              {
+                "case_id": "banking77-test-1867",
+                "text": "I would like to know why my payment is still pending, can you help?",
+                "expected": "pending_transfer",
+                "predicted": "pending_card_payment"
+              },
+              {
+                "case_id": "banking77-test-2504",
+                "text": "can I have a non virtual card?",
+                "expected": "order_physical_card",
+                "predicted": "get_physical_card"
+              },
+              {
+                "case_id": "banking77-test-1712",
+                "text": "I want to reverse a purchase. Can I cancel it?",
+                "expected": "request_refund",
+                "predicted": "reverted_card_payment?"
+              },
+              {
+                "case_id": "banking77-test-0538",
+                "text": "I attempted to use my card while I was intoxicated, and I failed to input my PIN, and the machine kept my card. How soon can I have it back?",
+                "expected": "pin_blocked",
+                "predicted": "card_swallowed"
+              },
+              {
+                "case_id": "banking77-test-0917",
+                "text": "How can I use American Express to add funds to my account?",
+                "expected": "supported_cards_and_currencies",
+                "predicted": "topping_up_by_card"
+              },
+              {
+                "case_id": "banking77-test-0252",
+                "text": "Is it permissible to hold money in multiple currencies?",
+                "expected": "fiat_currency_support",
+                "predicted": "supported_cards_and_currencies"
+              },
+              {
+                "case_id": "banking77-test-0237",
+                "text": "My account was charged for a withdraw I tried to make that was decline.",
+                "expected": "pending_cash_withdrawal",
+                "predicted": "declined_cash_withdrawal"
+              },
+              {
+                "case_id": "banking77-test-0346",
+                "text": "Can I space out how often money is transferred along my travels?",
+                "expected": "automatic_top_up",
+                "predicted": "transfer_timing"
+              },
+              {
+                "case_id": "banking77-test-1863",
+                "text": "When will my transfer go through?",
+                "expected": "pending_transfer",
+                "predicted": "transfer_timing"
+              },
+              {
+                "case_id": "banking77-test-0619",
+                "text": "What are the fees for top-ups?",
+                "expected": "top_up_by_bank_transfer_charge",
+                "predicted": "top_up_by_card_charge"
+              },
+              {
+                "case_id": "banking77-test-1338",
+                "text": "I did a top-up, but I'm not seeing it in my wallet yet.",
+                "expected": "topping_up_by_card",
+                "predicted": "pending_top_up"
+              },
+              {
+                "case_id": "banking77-test-1753",
+                "text": "I can't transfer money from my account.",
+                "expected": "declined_transfer",
+                "predicted": "failed_transfer"
+              },
+              {
+                "case_id": "banking77-test-2989",
+                "text": "I got my American Express in Apple Bay but top up is not working",
+                "expected": "apple_pay_or_google_pay",
+                "predicted": "top_up_failed"
+              },
+              {
+                "case_id": "banking77-test-1422",
+                "text": "How do I freeze my card using the app?",
+                "expected": "compromised_card",
+                "predicted": "lost_or_stolen_card"
+              },
+              {
+                "case_id": "banking77-test-0714",
+                "text": "I made an error in payment yesterday and I need it fixed asap because it's for my rent tomorrow.",
+                "expected": "cancel_transfer",
+                "predicted": "failed_transfer"
+              },
+              {
+                "case_id": "banking77-test-1258",
+                "text": "I received my card but not my PIN.",
+                "expected": "get_physical_card",
+                "predicted": "card_arrival"
+              },
+              {
+                "case_id": "banking77-test-0122",
+                "text": "I made a currency exchange and think I was charged more than I should of been.",
+                "expected": "card_payment_wrong_exchange_rate",
+                "predicted": "exchange_charge"
+              },
+              {
+                "case_id": "banking77-test-0587",
+                "text": "what is the charges for new card?",
+                "expected": "contactless_not_working",
+                "predicted": "get_physical_card"
+              }
+            ]
+          },
+          "price_per_m": 0.021,
+          "median_ms": 198.55677250000002,
+          "mean_ms": 215.2029376948052,
+          "p95_ms": 286.56702014999996
+        }
+      ],
+      "source": {
+        "name": "BANKING77",
+        "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv",
+        "credit": "Inigo Casanueva, Tadas Temcinas, Daniela Gerz, Matthew Henderson, Ivan Vulic; PolyAI",
+        "license": "CC-BY-4.0",
+        "note": "One English banking-domain sample, four test messages per intent; not the full official benchmark. Pretraining exposure is unknown; no training examples or in-context examples supplied."
+      },
+      "group": null,
+      "stage": null,
+      "tie_broken_by_speed": false,
+      "best_value": "openrouter-jev",
+      "json_url": "data/run-banking77-jev-1-16-20261218.json",
+      "csv_url": "data/run-banking77-jev-1-16-20261218.csv"
     },
     {
       "id": "run-banking77-20260921",
@@ -18495,6 +20511,14 @@
           "median_ms": 1513.5609926666668
         },
         {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "price_per_m": 0.021,
+          "correct_labels": 149,
+          "planned": 150,
+          "median_ms": 210.99611233333334
+        },
+        {
           "name": "typesafe-jev-latest",
           "label": "typesafe-jev-latest",
           "price_per_m": 0.042,
@@ -18999,6 +21023,15 @@
             }
           },
           {
+            "name": "typesafe-jev-1.16",
+            "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+            "outcomes": {
+              "score": "passed",
+              "noul": "passed",
+              "choice": "passed"
+            }
+          },
+          {
             "name": "typesafe-jev-latest",
             "label": "typesafe-jev-latest",
             "outcomes": {
@@ -19098,6 +21131,14 @@
           "correct_labels": 50,
           "planned": 50,
           "median_ms": 362.100681
+        },
+        {
+          "name": "typesafe-jev-1.16",
+          "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
+          "price_per_m": 0.021,
+          "correct_labels": 50,
+          "planned": 50,
+          "median_ms": 388.211993
         },
         {
           "name": "morph-reflex",
@@ -19403,6 +21444,13 @@
           {
             "name": "typesafe-jev-1.13",
             "label": "typesafe-jev-1.13",
+            "outcomes": {
+              "image": "passed"
+            }
+          },
+          {
+            "name": "typesafe-jev-1.16",
+            "label": "typesafe-jev-1.16 \u00b7 run 18 Dec",
             "outcomes": {
               "image": "passed"
             }
