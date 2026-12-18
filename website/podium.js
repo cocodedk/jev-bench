@@ -125,7 +125,8 @@ export function renderOverall(groups) {
 			`Overall ranking across ${group.models[0].planned} answers: most correct first; equal scores go to the faster average median time`;
 		winnerLine(part(root, "overall-winner"), group);
 		rankingRows(part(root, "overall-body"), group);
-		sanityTable(root, group.sanity);
+		part(root, "sanity").hidden = group.sanity.models.length === 0;
+		if (group.sanity.models.length) sanityTable(root, group.sanity);
 		return root;
 	});
 	byId("overall-groups").replaceChildren(...sections);
