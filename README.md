@@ -140,4 +140,4 @@ Social previews use the branded 1200×630 `website/og-image.png`; the editable a
 
 Add datasets and experiment configurations without changing code. To support a different API protocol, add its adapter in `jev_bench/providers.py`, validate its configuration in `jev_bench/config.py`, and cover authentication isolation, malformed responses, and timeout behavior with independent offline tests before a bounded live check.
 
-Code is Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE) for the MIT-licensed Jev protocol-validation attribution and CC BY 4.0 BANKING77 dataset attribution.
+Code is MITNC-1.0 (MIT + NO CLAUDE); see [LICENSE](LICENSE) and [NOTICE](NOTICE) for the MIT-licensed Jev protocol-validation attribution and CC BY 4.0 BANKING77 dataset attribution.
